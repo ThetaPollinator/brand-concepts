@@ -5,16 +5,16 @@
   "image_bytes": 61858284,
   "video": 41,
   "video_bytes": 123433225,
-  "glb": 61,
-  "glb_bytes": 280538396,
+  "glb": 67,
+  "glb_bytes": 307716784,
   "world": 61,
   "world_bytes": 83935172,
   "social": 7,
   "social_bytes": 6200917,
-  "total": 581,
-  "total_bytes": 555965994
+  "total": 587,
+  "total_bytes": 583144382
  },
- "total_bytes": 555965994,
+ "total_bytes": 583144382,
  "assets": [
   {
    "path": "concepts/50/01_head-wire_base.webp",
@@ -1747,6 +1747,11 @@
    "sha256": "634d14a23ccb75af8342ad5bf503d6dc3c2a10683541c6a798cbdecc93c896ab"
   },
   {
+   "path": "concepts/61/3d/heatsink-forest.glb",
+   "bytes": 5922916,
+   "sha256": "8094a04b535620e7766e259a4b45647273aebb1beb3a1aa0835fa162f319f85d"
+  },
+  {
    "path": "concepts/61/3d/socket-crown.glb",
    "bytes": 9440992,
    "sha256": "6ee2e4176c8c0fe623944686ca954f98585c18bc8b2bb0eec802b90874ce749b"
@@ -1919,6 +1924,21 @@
    "sha256": "cac81bcbae048647a86b7a635e375595f0c0f0c8e369d0b647a2efc954a707ae",
    "width": 1600,
    "height": 800
+  },
+  {
+   "path": "concepts/62/3d/chart-peaks.glb",
+   "bytes": 3425848,
+   "sha256": "2fef763d882bf0a695a2697d4302569f2d5c29dc3a1182714443f219f4cafc63"
+  },
+  {
+   "path": "concepts/62/3d/clock-orbit.glb",
+   "bytes": 5831736,
+   "sha256": "a573b4f97a0bfd367e955f0a118b29623c01521d1dd65a2c409b67650738ed60"
+  },
+  {
+   "path": "concepts/62/3d/query-prism.glb",
+   "bytes": 1045812,
+   "sha256": "82be99093e49283a74ec188242c24b9f4e702102524a60e305f937a55658e2f4"
   },
   {
    "path": "concepts/62/3d/signal-spire.glb",
@@ -2105,9 +2125,19 @@
    "sha256": "418f5cd70a0f0ee3fa93efc018b07686384ff574b9755f84d3af754085c05129"
   },
   {
+   "path": "concepts/63/3d/coral-circuit.glb",
+   "bytes": 7855032,
+   "sha256": "1698b0b751ec52dc29baa755ddd6c5a2e2c2fd1df24b686390ce955e828b1b9c"
+  },
+  {
    "path": "concepts/63/3d/pressure-sphere.glb",
    "bytes": 2105952,
    "sha256": "ab3bf9b204df592b2144aa37d5acd24cd64b12a4fb6406adc8a6bf06245370de"
+  },
+  {
+   "path": "concepts/63/3d/seabed-hex-vents.glb",
+   "bytes": 3097044,
+   "sha256": "0eda3fcb866967397e33816cb8c0ab014b102ffb2c2520d7c8e98769278fba18"
   },
   {
    "path": "concepts/63/abyss-eye.webp",
