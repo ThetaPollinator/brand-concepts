@@ -5,16 +5,16 @@
   "image_bytes": 61858284,
   "video": 41,
   "video_bytes": 123433225,
-  "glb": 67,
-  "glb_bytes": 307716784,
-  "world": 61,
-  "world_bytes": 83935172,
+  "glb": 69,
+  "glb_bytes": 320192564,
+  "world": 63,
+  "world_bytes": 86967244,
   "social": 7,
   "social_bytes": 6200917,
-  "total": 587,
-  "total_bytes": 583144382
+  "total": 591,
+  "total_bytes": 598652234
  },
- "total_bytes": 583144382,
+ "total_bytes": 598652234,
  "assets": [
   {
    "path": "concepts/50/01_head-wire_base.webp",
@@ -2130,6 +2130,11 @@
    "sha256": "1698b0b751ec52dc29baa755ddd6c5a2e2c2fd1df24b686390ce955e828b1b9c"
   },
   {
+   "path": "concepts/63/3d/deep-sea-drone.glb",
+   "bytes": 2906400,
+   "sha256": "6041ced0f925a567414574f946fbec0a42f7860966c1f1741bc61c6bd7f439e1"
+  },
+  {
    "path": "concepts/63/3d/pressure-sphere.glb",
    "bytes": 2105952,
    "sha256": "ab3bf9b204df592b2144aa37d5acd24cd64b12a4fb6406adc8a6bf06245370de"
@@ -2302,6 +2307,11 @@
    "sha256": "9f91cc030288a078d9e2d60615874c90c8f683c4232c45a28f257958d1939f73",
    "width": 1600,
    "height": 800
+  },
+  {
+   "path": "concepts/64/3d/asteroid-drill.glb",
+   "bytes": 9569380,
+   "sha256": "72c05e3e5e2f6dcf63018670c6b141598fec03ad217d2ce9ab002c28ad8107e2"
   },
   {
    "path": "concepts/64/3d/lunar-hive.glb",
@@ -3771,6 +3781,11 @@
    "sha256": "c053f381a6ae021d35b9546c8ba81cc8d373b66b0bbc702d5918fed591300567"
   },
   {
+   "path": "world/61__heatsink-forest.glb",
+   "bytes": 1570416,
+   "sha256": "f7ce192dbbcfde84cc0a8fa1bde921fd919adb1995de76e60872c2adf4ecc2a3"
+  },
+  {
    "path": "world/61__socket-crown.glb",
    "bytes": 2008816,
    "sha256": "20c9418654e15df894af7c877cf6b0cff252a0ac216185e6e99765780fd108ce"
@@ -3779,6 +3794,11 @@
    "path": "world/61__wafer-moon.glb",
    "bytes": 1711816,
    "sha256": "d90d7e7444fad15f71dc6b2983f012b02cdc661a592f42e0f438352e9782d23f"
+  },
+  {
+   "path": "world/62__chart-peaks.glb",
+   "bytes": 1461656,
+   "sha256": "b41b8089fb7c076c051331ee57a93d255ab0fd23efc1c7f1e657bc1d74f57743"
   },
   {
    "path": "world/62__signal-spire.glb",

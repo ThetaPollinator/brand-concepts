@@ -19,10 +19,10 @@ See [Not affiliated](#not-affiliated).
 <!-- COUNTS:START -->
 | concept images (WebP) | 411 | 61.9 MB |
 | motion clips (MP4, 10 s) | 41 | 123.4 MB |
-| concept 3D models (GLB, Draco) | 67 | 307.7 MB |
-| world models (GLB) | 61 | 83.9 MB |
+| concept 3D models (GLB, Draco) | 69 | 320.2 MB |
+| world models (GLB) | 63 | 87.0 MB |
 | X header + avatars (PNG) | 7 | 6.2 MB |
-| **total** | **587** | **583.1 MB** |
+| **total** | **591** | **598.7 MB** |
 <!-- COUNTS:END -->
 
 ### Layout
@@ -55,8 +55,8 @@ tools/scan.py                          generic secret scan (run locally or in CI
 | [60](concepts/60/) | 8 | 1 | 3 |
 | [61](concepts/61/) | 20 | 3 | 5 |
 | [62](concepts/62/) | 20 | 3 | 5 |
-| [63](concepts/63/) | 20 | 3 | 5 |
-| [64](concepts/64/) | 20 | 3 | 3 |
+| [63](concepts/63/) | 20 | 3 | 6 |
+| [64](concepts/64/) | 20 | 3 | 4 |
 | [65](concepts/65/) | 20 | 3 | 3 |
 | [66](concepts/66/) | 20 | 3 | 3 |
 | [67](concepts/67/) | 20 | 3 | 3 |
