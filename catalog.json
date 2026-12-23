@@ -5,16 +5,16 @@
   "image_bytes": 61858284,
   "video": 41,
   "video_bytes": 123433225,
-  "glb": 46,
-  "glb_bytes": 200840340,
-  "world": 40,
-  "world_bytes": 53026592,
+  "glb": 61,
+  "glb_bytes": 280538396,
+  "world": 61,
+  "world_bytes": 83935172,
   "social": 7,
   "social_bytes": 6200917,
-  "total": 545,
-  "total_bytes": 445359358
+  "total": 581,
+  "total_bytes": 555965994
  },
- "total_bytes": 445359358,
+ "total_bytes": 555965994,
  "assets": [
   {
    "path": "concepts/50/01_head-wire_base.webp",
@@ -855,6 +855,11 @@
    "height": 800
   },
   {
+   "path": "concepts/54/3d/dome-swarm.glb",
+   "bytes": 5128260,
+   "sha256": "c6a6de09c4fabe0f37381754a1ead6f546281eb36c55ca16deeed55f00908f44"
+  },
+  {
    "path": "concepts/54/3d/queen-mandala.glb",
    "bytes": 3331160,
    "sha256": "3132d5cf5cd4c7f44d010f987bdcfb84a66c1db332aefaeba965ac263ef691d8"
@@ -967,6 +972,16 @@
    "path": "concepts/55/3d/bee-totem.glb",
    "bytes": 4846220,
    "sha256": "ddb1211a6311f82f51379b1ed77497c3ad51b4ccb212f00f38754ddbebd65944"
+  },
+  {
+   "path": "concepts/55/3d/reactor-sphere-hex.glb",
+   "bytes": 1396620,
+   "sha256": "7247bc74491898301f7653cdcf8171604da7fa8afac77ffdfb73c43de9fac3e5"
+  },
+  {
+   "path": "concepts/55/3d/torus-swarm.glb",
+   "bytes": 9105644,
+   "sha256": "f8af2e652d0f7899e12d6584958d47d81c5d537e0c128201fc94c50879a50d65"
   },
   {
    "path": "concepts/55/aurora-bees.webp",
@@ -1332,6 +1347,16 @@
    "sha256": "281ed71c47faf78ebcbbb8892a12e4888e137cfbab7e6465496d77c15febe370"
   },
   {
+   "path": "concepts/56/3d/turbine-reactor.glb",
+   "bytes": 7651532,
+   "sha256": "dfdb31774b22279217388fcd3ffdad9b53db1ef47eb8af3e23e92116f37e141e"
+  },
+  {
+   "path": "concepts/56/3d/wind-hive.glb",
+   "bytes": 3113596,
+   "sha256": "513766057f044233d8ec174ba347cbd7dc9b5c421a5727ca8eb79cc74473e24c"
+  },
+  {
    "path": "concepts/56/battery-honeycomb.webp",
    "bytes": 260228,
    "sha256": "6a1dcf339a7d6b1d23f60364d708de7710960ee89588311663f722ccbb9f6bca",
@@ -1396,9 +1421,19 @@
    "height": 800
   },
   {
+   "path": "concepts/57/3d/bloch-sphere.glb",
+   "bytes": 8166564,
+   "sha256": "34a55c315a6588b72911f988dd42fc5d33d99dc0af04811904cd11b5fc04b35b"
+  },
+  {
    "path": "concepts/57/3d/qubit-chandelier.glb",
    "bytes": 7842288,
    "sha256": "53fc2abbf66ae5b2f442821b1f5ac45d10e8044d113652a3571d20493918ac6b"
+  },
+  {
+   "path": "concepts/57/3d/qubit-lattice.glb",
+   "bytes": 925432,
+   "sha256": "1eb25a762e3ad7629c9387e816f7cf51a4a47d69392fd62224ff76ffb3567532"
   },
   {
    "path": "concepts/57/bloch-sphere.webp",
@@ -1470,6 +1505,16 @@
    "sha256": "70fee62a4f8ea5988ad7160f96d91ef60fb5c9b2bc8d24a270ff3cd60c064e6e"
   },
   {
+   "path": "concepts/58/3d/tesseract-hive.glb",
+   "bytes": 10106632,
+   "sha256": "782b8671dedb960af15ce6d49696e20cd9756795824efc65e10b0150400efe58"
+  },
+  {
+   "path": "concepts/58/3d/wormhole-ring.glb",
+   "bytes": 7713628,
+   "sha256": "a305840e7a6e2edb5f40819d63774bc5b730494f73a14a41aed1659d7278c3bd"
+  },
+  {
    "path": "concepts/58/clockwork-hive.webp",
    "bytes": 153526,
    "sha256": "ce858e8063da74873ae566b25b2371d51eff2d033ad6713f49826a288e3f2f49",
@@ -1534,9 +1579,19 @@
    "height": 800
   },
   {
+   "path": "concepts/59/3d/decision-tree.glb",
+   "bytes": 8498448,
+   "sha256": "b3cdc3139d82888d494ba19514a74391b0040eaac388c2acc5a35581aa1289b6"
+  },
+  {
    "path": "concepts/59/3d/feedback-loop.glb",
    "bytes": 4941804,
    "sha256": "aab773a026aa08000cf8799f3bf0e7322ece1556811b472b8a729b9b1897201f"
+  },
+  {
+   "path": "concepts/59/3d/instrument-wall.glb",
+   "bytes": 394524,
+   "sha256": "176482f6b8ffd0f0837cc3d098c53d58fffe6c45b7dec46a4642011b340bc3a8"
   },
   {
    "path": "concepts/59/agent-mesh.webp",
@@ -1608,6 +1663,16 @@
    "sha256": "59b3d464f4a106c3e141ac2176aa2a033b7d9785fb361595d58ed92e93b00a24"
   },
   {
+   "path": "concepts/60/3d/hive-tower-rise.glb",
+   "bytes": 9054172,
+   "sha256": "6ac893adb052edc858383378a618c998593c438aed56b7319c5de5fc3fb07419"
+  },
+  {
+   "path": "concepts/60/3d/honeycomb-city.glb",
+   "bytes": 1748576,
+   "sha256": "50f97948907210e601da92b8e9932f2b6bb92f8e8369b9958960e26a8c6a18a7"
+  },
+  {
    "path": "concepts/60/constructor-bee.webp",
    "bytes": 98760,
    "sha256": "743fb719f3318d9611df65e16656e09e489c247ba43220d429358f2b58df7e61",
@@ -1670,6 +1735,16 @@
    "width": 960,
    "height": 480,
    "duration_s": 10.08
+  },
+  {
+   "path": "concepts/61/3d/chiplet-array.glb",
+   "bytes": 3071464,
+   "sha256": "d3c03e1a7f465b78348b86500216067764429f3dc15a38aded535e0b4f4fc688"
+  },
+  {
+   "path": "concepts/61/3d/hbm-tower.glb",
+   "bytes": 3622964,
+   "sha256": "634d14a23ccb75af8342ad5bf503d6dc3c2a10683541c6a798cbdecc93c896ab"
   },
   {
    "path": "concepts/61/3d/socket-crown.glb",
@@ -3502,203 +3577,308 @@
   },
   {
    "path": "world/50__head-wire.glb",
-   "bytes": 1367636,
-   "sha256": "f83da5ea9e75fa1acece5d24cc1107f4c91667dd577721fce9e0190b91b16189"
+   "bytes": 1510652,
+   "sha256": "acbdf5f0a287bd6a90ffa18f9fa79c471f21d56d7f9f93832c01932e64cf00bc"
   },
   {
    "path": "world/51__gpu-perch.glb",
-   "bytes": 1142904,
-   "sha256": "c99d8455d684ba1f344ed113a05cc2fae0d004bd3efefcb6045e794be7414541"
+   "bytes": 1142940,
+   "sha256": "a94c3cf6bc1ae0ec4824a69830ff5fb62f4cde218b0da8130909f568e38117e4"
   },
   {
    "path": "world/51__hive-monolith.glb",
-   "bytes": 1303056,
-   "sha256": "aeb21b83cf40dc032d15c87bdd8c75da7f583acaddf12e1b6a1d4f5870dd6256"
+   "bytes": 1303092,
+   "sha256": "5a78cbc6bef57580a6f7cceed8a5277dab5b198fbcb7643248c23ae6ba8a5b85"
+  },
+  {
+   "path": "world/51__neon-cube.glb",
+   "bytes": 1557864,
+   "sha256": "998ca82bbea41c87235754e56987a4fb7cece7773431fa7801b803f77095b960"
+  },
+  {
+   "path": "world/52__edge-die.glb",
+   "bytes": 1039060,
+   "sha256": "32b7b5fb956ab925c5399ee2500f41b34fb309ba7d5891f9d1904fdc3f4ad21f"
   },
   {
    "path": "world/52__front-emblem.glb",
-   "bytes": 1340336,
-   "sha256": "8257e17334c4de5c78ca714ac73b835c0eb199971008b64c7987a2b589779b96"
+   "bytes": 1340372,
+   "sha256": "094b8ceaf4cc057b1fd33c6bdd1113a8361cbcfbbabf066930fc1a120ece4890"
+  },
+  {
+   "path": "world/52__honeycomb-core.glb",
+   "bytes": 1468136,
+   "sha256": "9d71cf402c43d5ad8738beadfc8ad96ab46320863cfb2a5a44b9b4f9021a6025"
+  },
+  {
+   "path": "world/53__honeycomb-blades.glb",
+   "bytes": 1051328,
+   "sha256": "d9a9566e58ca1446ed036d3df1a15a9f6d31ddc8e1c6900629ef5972acc6915c"
+  },
+  {
+   "path": "world/53__honeycomb-dome.glb",
+   "bytes": 1345240,
+   "sha256": "5ea540577c98f0bdb45a48593f3618b41ee2da10e05e9893176204e7257ef1c6"
   },
   {
    "path": "world/53__studio-portrait.glb",
-   "bytes": 1773440,
-   "sha256": "4f3f04516c0b8a37d5da85aa7f2db8bcff0dc1a4a8e108a9bb9aca32b48f738d"
+   "bytes": 1773476,
+   "sha256": "9e98b3fa18b1ae8a3d653c29ff578928153b9548e2e2c51a8dea18b77c97eb33"
+  },
+  {
+   "path": "world/54__dome-swarm.glb",
+   "bytes": 1395572,
+   "sha256": "d91487681e683ecc67c3019ac7cb324ba71e5f9b4d3723e89374e417bc6222e2"
   },
   {
    "path": "world/54__queen-mandala.glb",
-   "bytes": 1260616,
-   "sha256": "9ddd859a7f1cf9881915ed9f4cd664618a58a140545ae7ea95f95961678c50a4"
+   "bytes": 1260648,
+   "sha256": "034e9430660ae8bf0dcde69c93b55236416aa63286eba4610ffb40c846d6c95f"
+  },
+  {
+   "path": "world/54__swarm-river-rack.glb",
+   "bytes": 1184364,
+   "sha256": "3b22cba384f04f6ef8a7299c289488fa02c1ede7553c32d2ba3b1e00b540b0f1"
   },
   {
    "path": "world/55__bee-totem.glb",
-   "bytes": 1450204,
-   "sha256": "61a5dc97c64c8d284060a03c7b7823d7b1edc5f80965a48e0d80d82e17e7fc5d"
+   "bytes": 1522844,
+   "sha256": "318a9e1648e007b0ee18e2a74a0d3060345be5b53908f088a6237a24c273676b"
+  },
+  {
+   "path": "world/55__reactor-sphere-hex.glb",
+   "bytes": 646824,
+   "sha256": "23d77724f072586b248ba77abdd0e8acdff8ea3066b3d528da3387b1198a38e9"
+  },
+  {
+   "path": "world/55__torus-swarm.glb",
+   "bytes": 1946592,
+   "sha256": "065760fb0d6a8d2a10fdb087ca817e15577ef0b310d8df21f4163f89121007cb"
   },
   {
    "path": "world/56__plasma-wings.glb",
-   "bytes": 2145624,
-   "sha256": "5ce02fe6bca52f1fe8a5eba753bd637969dc35aecf181cf146acfb3e9508f431"
+   "bytes": 2252064,
+   "sha256": "3003fc391d22e28135927318eafca9cd7ff038bd90e10b1a70e2572018cc396d"
+  },
+  {
+   "path": "world/56__turbine-reactor.glb",
+   "bytes": 1752444,
+   "sha256": "d6dd7031b8affe4feecf308ab00d8ea0d32e03c98f8e50205bfa6d073384de74"
+  },
+  {
+   "path": "world/56__wind-hive.glb",
+   "bytes": 1346164,
+   "sha256": "94084e880276262ef87176c3050b72329fcc4d9aa88dfa444073510d198638b2"
+  },
+  {
+   "path": "world/57__bloch-sphere.glb",
+   "bytes": 1849240,
+   "sha256": "170ded04a5bbc885a5511b4a2e029a7378d73370b11e5b0aa66eabc3dc274b0d"
   },
   {
    "path": "world/57__qubit-chandelier.glb",
-   "bytes": 1607988,
-   "sha256": "6ea62da6c596bbb2f024dc8795982c01fb1d49f15ab8ed8ec4eeeb792921bdd6"
+   "bytes": 1788164,
+   "sha256": "4cd1f85265fa8ddba02d95733316434bdf68fd830afb2137fa6d43355c42b22f"
+  },
+  {
+   "path": "world/57__qubit-lattice.glb",
+   "bytes": 951624,
+   "sha256": "f9ed81a807680527ae637e38e0e50ac5721589b2d18dd943b4f825410a815147"
   },
   {
    "path": "world/58__clockwork-hive.glb",
-   "bytes": 1750380,
-   "sha256": "415a45eed8d169b7867a99b56c7415e8fe0e715649763730f047694ac6b32237"
+   "bytes": 1827828,
+   "sha256": "d1cbbeaeaa2572b0270c4ae17a39f6eda3541760e371b6f33d1668819afc3978"
+  },
+  {
+   "path": "world/58__tesseract-hive.glb",
+   "bytes": 2056624,
+   "sha256": "cc28a73b0b343d997c1804444d6d95fc8bc6b5d950957d48bd5e938deb229cce"
+  },
+  {
+   "path": "world/58__wormhole-ring.glb",
+   "bytes": 1575796,
+   "sha256": "68dff66e88b5e7b6e9ac75519987de2301ceac1b885d4c43e73a6119f175672e"
+  },
+  {
+   "path": "world/59__decision-tree.glb",
+   "bytes": 1673864,
+   "sha256": "338ad6a21f9ca20aafc6584cd51e909921e7694a5b291980b5af91cb6a167c49"
   },
   {
    "path": "world/59__feedback-loop.glb",
-   "bytes": 1627352,
-   "sha256": "1793857c938a79126ecd95d79b85fcdca2ca54f1a04ef72184c77916b8b27b43"
+   "bytes": 1627388,
+   "sha256": "ba3b338d71869a2ecc669efd8d9c389c0389a05302ab83498ece19a6e1f702fe"
+  },
+  {
+   "path": "world/59__instrument-wall.glb",
+   "bytes": 679124,
+   "sha256": "3895368356ece40552ac01c54a2e53c1e0b7b7b85c812ebda5e7ea16ed9c19de"
   },
   {
    "path": "world/60__constructor-bee.glb",
-   "bytes": 1625984,
-   "sha256": "9c44607ed84c04146198f290ae51a960dcd2e52f676a7f7da56c582ef89b4ce9"
+   "bytes": 1626020,
+   "sha256": "a1361542421328c1678cdb566dd32cd7a56899d28effd77d2ba25f4d7868462f"
+  },
+  {
+   "path": "world/60__hive-tower-rise.glb",
+   "bytes": 1878604,
+   "sha256": "10956f1bec846111256a87ee378ccf05e7311bbd2d384464467bd83a0cee894f"
+  },
+  {
+   "path": "world/60__honeycomb-city.glb",
+   "bytes": 1513424,
+   "sha256": "830fdaf0100a4b67eb4b0deb70b47fa01acbbc1ea98d23a55c7a7e1d94d40789"
+  },
+  {
+   "path": "world/61__chiplet-array.glb",
+   "bytes": 1161120,
+   "sha256": "e531dfad96d482d46ecb3ea9951c9ba2a24b08e4ba429307f1669c0d10d07d11"
+  },
+  {
+   "path": "world/61__hbm-tower.glb",
+   "bytes": 1220468,
+   "sha256": "c053f381a6ae021d35b9546c8ba81cc8d373b66b0bbc702d5918fed591300567"
   },
   {
    "path": "world/61__socket-crown.glb",
-   "bytes": 1836664,
-   "sha256": "2462005c1719663397a44d66b9f060f3459cdab0ab927b204a6c031450865897"
+   "bytes": 2008816,
+   "sha256": "20c9418654e15df894af7c877cf6b0cff252a0ac216185e6e99765780fd108ce"
   },
   {
    "path": "world/61__wafer-moon.glb",
-   "bytes": 1711780,
-   "sha256": "4f4e22ea1e8e8b6e9d029735772157d1149f3f33a455ee05cc49f2399dc27904"
+   "bytes": 1711816,
+   "sha256": "d90d7e7444fad15f71dc6b2983f012b02cdc661a592f42e0f438352e9782d23f"
   },
   {
    "path": "world/62__signal-spire.glb",
-   "bytes": 988912,
-   "sha256": "c098899760fd7555aab215e22e6be44745753fc40f7899641fc6ace1de4279b6"
+   "bytes": 1027332,
+   "sha256": "313337cb9b2f91d8f1aefdb7177e480a8401ce6912fc200b7b7bace641a2affe"
   },
   {
    "path": "world/62__telemetry-globe.glb",
-   "bytes": 1392644,
-   "sha256": "077d397e389d649a0a96ac10f010b0855c4688e4eac4516e00ffbdb7251b03b3"
+   "bytes": 1392680,
+   "sha256": "721ca69d62166f777e17a5c5096e97662d45e1dc34f7ecb36038ba9589be7306"
   },
   {
    "path": "world/63__buoy-cluster.glb",
-   "bytes": 941708,
-   "sha256": "581fccec82a31a3b513a1c36921ed150268d4e53cf35fcd2e77707c818fd9209"
+   "bytes": 979088,
+   "sha256": "7f0ca584ac1d8b27185b2550f3e111d8e1364b2c9264911a16a5b4d7396763da"
   },
   {
    "path": "world/63__cable-landing-station.glb",
-   "bytes": 1586764,
-   "sha256": "4dc42a6ce31e8c5aea5c0d64b8960e9da871e6b03827a93f0398c6ba5e67cac9"
+   "bytes": 1770016,
+   "sha256": "d7dd0a1aa8b1b6b5ec4c9feb322a6ceb38c455c544bdf86a193ff7e996940268"
   },
   {
    "path": "world/63__pressure-sphere.glb",
-   "bytes": 742380,
-   "sha256": "6919f27ec7d788abee38a2e1b7119c44bbe551418598d81e6e11cd1138dd1748"
+   "bytes": 772036,
+   "sha256": "0a87c863dbc0f37b2a40a88575ad0191dfe2d4ef5bd800eabf6ac12f484c771a"
   },
   {
    "path": "world/64__lunar-hive.glb",
-   "bytes": 1582160,
-   "sha256": "9cbe1684775422e653e4b04e57bfe2f7675771b4ba1b8af3f6cb6bb91d178e01"
+   "bytes": 1582276,
+   "sha256": "cb9633b2cdebbb756ea35895704f51d4cd7369c2287f9175959595b24967ece6"
   },
   {
    "path": "world/64__orbital-ring.glb",
-   "bytes": 1287980,
-   "sha256": "b34d0817dd24151572fc972216704f5ce476c5eaccf61a4587cf90b39a282d0e"
+   "bytes": 1288100,
+   "sha256": "32b91fcd3c18154874361e1180577e990a9aaba902219696f72da654f2060bf0"
   },
   {
    "path": "world/64__satellite-bee.glb",
-   "bytes": 1184980,
-   "sha256": "051a33679a9325b88c5e31cc09f229bbdfdbdd7f80a245d67e5ebaf76493cf8a"
+   "bytes": 1185016,
+   "sha256": "333d1f05cbcb7a8a34d44da75a01a82d40d2112b1a1b3a1aabf4f5282d6c65a3"
   },
   {
    "path": "world/65__bloch-globe.glb",
-   "bytes": 728292,
-   "sha256": "ffbe3cef7e4ba26f481ce233eafe4f3f8566a69ceda86576e871e9a446d4645e"
+   "bytes": 789576,
+   "sha256": "fd2928ca06dac4de0189351ed6e4513770792e222707853ae08e71aec635554e"
   },
   {
    "path": "world/65__cryostat-chandelier.glb",
-   "bytes": 1698488,
-   "sha256": "27d9289654d8bfe9bb19b263f0b423931089a92b34efea7feca43f9f79ec84d7"
+   "bytes": 1698524,
+   "sha256": "ee8e8e374b3d52b53ffd32ce0ff60122cf0afdaaee365817466402e67bce6928"
   },
   {
    "path": "world/65__qubit-ring.glb",
-   "bytes": 1854548,
-   "sha256": "abcddacdd7e158c77bcba00cfe3f3203957674caa735eb377732cbe95cf7bbd2"
+   "bytes": 1936632,
+   "sha256": "20a48dc37d8ca475674b1918954cf54d03bb9100d3564ca3c56118cdf9dd4d08"
   },
   {
    "path": "world/66__memory-vault.glb",
-   "bytes": 1441480,
-   "sha256": "a7aaff57e5ee61bd0955663df010abac61bc73054ef97612502d503ed699deeb"
+   "bytes": 1441516,
+   "sha256": "1614e76cc7c5a03606a1d9f3671591aa52e8c35362fdfe177e67025e9577641c"
   },
   {
    "path": "world/66__orchestrator-desk.glb",
-   "bytes": 1265020,
-   "sha256": "416e2f8f345b19ccaa864b94e62151d9345d14f86ae482c376d83c13782cea0d"
+   "bytes": 1289192,
+   "sha256": "728ebdee841c7ba146eda244d3736b0c05d2366c796c5008ac8afd87e549d1f7"
   },
   {
    "path": "world/66__sandbox-cage.glb",
-   "bytes": 1511328,
-   "sha256": "c55adefdb2eb6df606d8f6f678a38bbc2e1e67667ff000d7624a9e082a642a85"
+   "bytes": 1511364,
+   "sha256": "62f8e743bae70dbc50e839e4c5d711cdc34b15dd5046ca13deb1dfec47c5abb8"
   },
   {
    "path": "world/67__holographic-stage.glb",
-   "bytes": 1289180,
-   "sha256": "c7451234ab51ecfc13651ec4dd3083b7facadaa51d5432fd118133c633f12920"
+   "bytes": 1289216,
+   "sha256": "245119cf881f904c811c5857475cae31e6b48c953f73c4fdddae8d9e18b0fab7"
   },
   {
    "path": "world/67__mesh-viewport.glb",
-   "bytes": 1015300,
-   "sha256": "204cae722cdfc26dc5107e222f8329ee2a30066a22beb114ab3f362be9b20d48"
+   "bytes": 1015336,
+   "sha256": "7b058ad07b69914aaeacc70de0b3a35801f5006a8ba51f3f31738c6dbc500624"
   },
   {
    "path": "world/67__vr-headset-bee.glb",
-   "bytes": 1334356,
-   "sha256": "c0fceec731f55293885d5ddccc45297ea1210ba460866980879f7f71a22999bd"
+   "bytes": 1355356,
+   "sha256": "1768d6e8b4534527748e6651bc5f699a4480146fa908a99a92ebc0a2de67674d"
   },
   {
    "path": "world/68__block-forge.glb",
-   "bytes": 705968,
-   "sha256": "6d2e815a6a667db9747f85129bc8c3a217c8e7d8759174a000a627b4a7f1e6a3"
+   "bytes": 710452,
+   "sha256": "80af6b567c154355c59fef0c747f27c656c561ac2f0c52d970fecf84795f40aa"
   },
   {
    "path": "world/68__hash-lock.glb",
-   "bytes": 1155876,
-   "sha256": "540c006c47a6d3fbe122da93b9ee009ef8e27c7296a2dadff4dbdcc60fd16722"
+   "bytes": 1174248,
+   "sha256": "6f0991130c8d6827d996d2924fe93097c72d3210428117dc3d1049ee2a31df96"
   },
   {
    "path": "world/68__token-stack.glb",
-   "bytes": 1242880,
-   "sha256": "04658e75f23428f986a9a61d2c946b0d1b45ebc5a1e55f339b3424b3b021ff0c"
+   "bytes": 1347840,
+   "sha256": "5e96bc06767c0bac51b00fbb6a01bd5610bb7c680cb7a9c871207f2010927f24"
   },
   {
    "path": "world/69__basketball-hex.glb",
-   "bytes": 857480,
-   "sha256": "98989c235f5826495d8b6e4f551e9a9154d3e6c428a85bc36305189c6bbe72a6"
+   "bytes": 931616,
+   "sha256": "2efadd1bd164fefd244a1a7f64dba2da251b75cbeb868101cde5fcf7d5402794"
   },
   {
    "path": "world/69__game-controller-hive.glb",
-   "bytes": 842492,
-   "sha256": "bbbf461f240fe470df83e643f46a3b553cbf78d7838ed004043700c21ac56f26"
+   "bytes": 842528,
+   "sha256": "ad4263a94e870e4df9f84adb22ba37b8a254b0d81d494567228defc66ee7f33e"
   },
   {
    "path": "world/69__trophy-hex.glb",
-   "bytes": 672864,
-   "sha256": "abd5f2ec70ab5e5b143199f5bc0c4597a96cfc3cdea11c9f9dfcb02c8674d33b"
+   "bytes": 683472,
+   "sha256": "f6ce42343d363ac4963aca067d02915dc8c2f546bebfe97547ad501bde10f0be"
   },
   {
    "path": "world/70__battery-honeycomb.glb",
-   "bytes": 1108004,
-   "sha256": "7cad643b1d397ac7a0661a6b73bbdb442974dfc0cddcef5ba95bf23c9f04ac94"
+   "bytes": 1223500,
+   "sha256": "4b6b0f87ab31c5a0d8c3c8d0d185f393fa7d4a8817e518ec97b0e208dc3e378d"
   },
   {
    "path": "world/70__rooftop-edge-node.glb",
-   "bytes": 1259308,
-   "sha256": "6173866ff93927c8cb49f3534e81f39928806a853eeb5355763121603600759e"
+   "bytes": 1259340,
+   "sha256": "c890d5c1b0a0bf457087a1a588577af12c02989c0a2d9092c02e5ab6182a7473"
   },
   {
    "path": "world/70__transformer-perch.glb",
-   "bytes": 1392236,
-   "sha256": "516ca1eee177efbb2803d0512f8cefc69ed18d4fea8124567f14bb70e1af7c2c"
+   "bytes": 1449324,
+   "sha256": "d440db28f00f0f2f62b612f05d6a79d70ae681291371493f3a9ba56d6b40b413"
   }
  ]
 }
