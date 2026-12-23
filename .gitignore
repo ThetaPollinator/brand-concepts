@@ -1,0 +1,27 @@
+# Credentials and local state never belong in this repo.
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+secrets/
+credentials*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Working files
+*.zip
+*.bak
+*.tmp
+~$*
