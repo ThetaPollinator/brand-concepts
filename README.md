@@ -17,8 +17,6 @@ See [Not affiliated](#not-affiliated).
 | set | files | size |
 |---|---|---|
 <!-- COUNTS:START -->
-| set | files | size |
-|---|---|---|
 | concept images (WebP) | 411 | 61.9 MB |
 | motion clips (MP4, 10 s) | 41 | 123.4 MB |
 | concept 3D models (GLB, Draco) | 67 | 307.7 MB |
@@ -104,6 +102,7 @@ spec, layout and the asset log — live in the organisation profile repository u
 
 - Artwork, images, video and 3D models: [Creative Commons Attribution 4.0 International](LICENSE).
 - `catalog.json`, `tools/scan.py` and repository text: MIT.
+- Trademarks and the Theta marks carve-out: [NOTICE.md](NOTICE.md).
 
 ## Not affiliated
 
