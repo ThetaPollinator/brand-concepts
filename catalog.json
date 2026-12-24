@@ -5,16 +5,16 @@
   "image_bytes": 84079542,
   "video": 41,
   "video_bytes": 123433225,
-  "glb": 101,
-  "glb_bytes": 472225264,
-  "world": 99,
-  "world_bytes": 136226564,
+  "glb": 107,
+  "glb_bytes": 504825944,
+  "worlds": 130,
+  "worlds_bytes": 172724965,
   "social": 7,
   "social_bytes": 6200917,
-  "total": 779,
-  "total_bytes": 822165512
+  "total": 816,
+  "total_bytes": 891264593
  },
- "total_bytes": 822165512,
+ "total_bytes": 891264593,
  "assets": [
   {
    "path": "3d/50_head-wire.glb",
@@ -722,6 +722,48 @@
    "batch": 74,
    "bytes": 9082956,
    "sha256": "f0d37944aa09f72f8c48fdad2101b7df6708f8a05707752c629f7a71764a4e72"
+  },
+  {
+   "path": "3d/75_chimera-bust.glb",
+   "set": "3d",
+   "batch": 75,
+   "bytes": 7074716,
+   "sha256": "d017e82e9b3e5d2ba0289373ad654f8f7da3fb79f97cf20fc06b7f2f1c2298df"
+  },
+  {
+   "path": "3d/75_chimera-crouch.glb",
+   "set": "3d",
+   "batch": 75,
+   "bytes": 3898808,
+   "sha256": "b44e5d77a7f42a11434c7693f83b7d50e1bb92ff4acb3ef40cc321d86509009f"
+  },
+  {
+   "path": "3d/75_chimera-heart-core.glb",
+   "set": "3d",
+   "batch": 75,
+   "bytes": 9574880,
+   "sha256": "c884cbe6fca5e881293fd2cf0a730661cd94f54fbb85b683c78679ffa886cda3"
+  },
+  {
+   "path": "3d/76_godzilla-monument.glb",
+   "set": "3d",
+   "batch": 76,
+   "bytes": 7673424,
+   "sha256": "4a3e9099c9a339d5a3786d9c71bd2b37499d8cd28ef0775c4d7071041a83cfd5"
+  },
+  {
+   "path": "3d/76_the-giant-wakes.glb",
+   "set": "3d",
+   "batch": 76,
+   "bytes": 1099576,
+   "sha256": "c8819037d1f232861ddd25142b3e57fbd833583f1dedc5b05e6e68a218ff40e6"
+  },
+  {
+   "path": "3d/76_thetazilla-portrait.glb",
+   "set": "3d",
+   "batch": 76,
+   "bytes": 3279276,
+   "sha256": "d51510c8d3b1c8ab630e9842c550e7984344cc63c8e2a2729062f584b37da419"
   },
   {
    "path": "clips/50_avatar-bee-neon_10s.mp4",
@@ -5976,697 +6018,924 @@
    "height": 1200
   },
   {
-   "path": "world/50__head-wire.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/50__head-wire.glb",
+   "set": "worlds",
    "batch": 50,
    "bytes": 1510652,
    "sha256": "acbdf5f0a287bd6a90ffa18f9fa79c471f21d56d7f9f93832c01932e64cf00bc"
   },
   {
-   "path": "world/51__gpu-perch.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/51__gpu-perch.glb",
+   "set": "worlds",
    "batch": 51,
    "bytes": 1142940,
    "sha256": "a94c3cf6bc1ae0ec4824a69830ff5fb62f4cde218b0da8130909f568e38117e4"
   },
   {
-   "path": "world/51__hive-monolith.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/51__hive-monolith.glb",
+   "set": "worlds",
    "batch": 51,
    "bytes": 1303092,
    "sha256": "5a78cbc6bef57580a6f7cceed8a5277dab5b198fbcb7643248c23ae6ba8a5b85"
   },
   {
-   "path": "world/51__neon-cube.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/51__neon-cube.glb",
+   "set": "worlds",
    "batch": 51,
    "bytes": 1557864,
    "sha256": "998ca82bbea41c87235754e56987a4fb7cece7773431fa7801b803f77095b960"
   },
   {
-   "path": "world/52__edge-die.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/52__edge-die.glb",
+   "set": "worlds",
    "batch": 52,
    "bytes": 1039060,
    "sha256": "32b7b5fb956ab925c5399ee2500f41b34fb309ba7d5891f9d1904fdc3f4ad21f"
   },
   {
-   "path": "world/52__front-emblem.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/52__front-emblem.glb",
+   "set": "worlds",
    "batch": 52,
    "bytes": 1340372,
    "sha256": "094b8ceaf4cc057b1fd33c6bdd1113a8361cbcfbbabf066930fc1a120ece4890"
   },
   {
-   "path": "world/52__honeycomb-core.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/52__honeycomb-core.glb",
+   "set": "worlds",
    "batch": 52,
    "bytes": 1468136,
    "sha256": "9d71cf402c43d5ad8738beadfc8ad96ab46320863cfb2a5a44b9b4f9021a6025"
   },
   {
-   "path": "world/53__honeycomb-blades.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/53__honeycomb-blades.glb",
+   "set": "worlds",
    "batch": 53,
    "bytes": 1051328,
    "sha256": "d9a9566e58ca1446ed036d3df1a15a9f6d31ddc8e1c6900629ef5972acc6915c"
   },
   {
-   "path": "world/53__honeycomb-dome.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/53__honeycomb-dome.glb",
+   "set": "worlds",
    "batch": 53,
    "bytes": 1345240,
    "sha256": "5ea540577c98f0bdb45a48593f3618b41ee2da10e05e9893176204e7257ef1c6"
   },
   {
-   "path": "world/53__studio-portrait.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/53__studio-portrait.glb",
+   "set": "worlds",
    "batch": 53,
    "bytes": 1773476,
    "sha256": "9e98b3fa18b1ae8a3d653c29ff578928153b9548e2e2c51a8dea18b77c97eb33"
   },
   {
-   "path": "world/54__dome-swarm.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/54__dome-swarm.glb",
+   "set": "worlds",
    "batch": 54,
    "bytes": 1395572,
    "sha256": "d91487681e683ecc67c3019ac7cb324ba71e5f9b4d3723e89374e417bc6222e2"
   },
   {
-   "path": "world/54__queen-mandala.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/54__queen-mandala.glb",
+   "set": "worlds",
    "batch": 54,
    "bytes": 1260648,
    "sha256": "034e9430660ae8bf0dcde69c93b55236416aa63286eba4610ffb40c846d6c95f"
   },
   {
-   "path": "world/54__swarm-river-rack.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/54__swarm-river-rack.glb",
+   "set": "worlds",
    "batch": 54,
    "bytes": 1184364,
    "sha256": "3b22cba384f04f6ef8a7299c289488fa02c1ede7553c32d2ba3b1e00b540b0f1"
   },
   {
-   "path": "world/55__bee-totem.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/55__bee-totem.glb",
+   "set": "worlds",
    "batch": 55,
    "bytes": 1522844,
    "sha256": "318a9e1648e007b0ee18e2a74a0d3060345be5b53908f088a6237a24c273676b"
   },
   {
-   "path": "world/55__reactor-sphere-hex.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/55__reactor-sphere-hex.glb",
+   "set": "worlds",
    "batch": 55,
    "bytes": 646824,
    "sha256": "23d77724f072586b248ba77abdd0e8acdff8ea3066b3d528da3387b1198a38e9"
   },
   {
-   "path": "world/55__torus-swarm.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/55__torus-swarm.glb",
+   "set": "worlds",
    "batch": 55,
    "bytes": 1946592,
    "sha256": "065760fb0d6a8d2a10fdb087ca817e15577ef0b310d8df21f4163f89121007cb"
   },
   {
-   "path": "world/56__plasma-wings.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/56__plasma-wings.glb",
+   "set": "worlds",
    "batch": 56,
    "bytes": 2252064,
    "sha256": "3003fc391d22e28135927318eafca9cd7ff038bd90e10b1a70e2572018cc396d"
   },
   {
-   "path": "world/56__turbine-reactor.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/56__turbine-reactor.glb",
+   "set": "worlds",
    "batch": 56,
    "bytes": 1752444,
    "sha256": "d6dd7031b8affe4feecf308ab00d8ea0d32e03c98f8e50205bfa6d073384de74"
   },
   {
-   "path": "world/56__wind-hive.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/56__wind-hive.glb",
+   "set": "worlds",
    "batch": 56,
    "bytes": 1346164,
    "sha256": "94084e880276262ef87176c3050b72329fcc4d9aa88dfa444073510d198638b2"
   },
   {
-   "path": "world/57__bloch-sphere.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/57__bloch-sphere.glb",
+   "set": "worlds",
    "batch": 57,
    "bytes": 1849240,
    "sha256": "170ded04a5bbc885a5511b4a2e029a7378d73370b11e5b0aa66eabc3dc274b0d"
   },
   {
-   "path": "world/57__qubit-chandelier.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/57__qubit-chandelier.glb",
+   "set": "worlds",
    "batch": 57,
    "bytes": 1788164,
    "sha256": "4cd1f85265fa8ddba02d95733316434bdf68fd830afb2137fa6d43355c42b22f"
   },
   {
-   "path": "world/57__qubit-lattice.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/57__qubit-lattice.glb",
+   "set": "worlds",
    "batch": 57,
    "bytes": 951624,
    "sha256": "f9ed81a807680527ae637e38e0e50ac5721589b2d18dd943b4f825410a815147"
   },
   {
-   "path": "world/58__clockwork-hive.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/58__clockwork-hive.glb",
+   "set": "worlds",
    "batch": 58,
    "bytes": 1827828,
    "sha256": "d1cbbeaeaa2572b0270c4ae17a39f6eda3541760e371b6f33d1668819afc3978"
   },
   {
-   "path": "world/58__tesseract-hive.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/58__tesseract-hive.glb",
+   "set": "worlds",
    "batch": 58,
    "bytes": 2056624,
    "sha256": "cc28a73b0b343d997c1804444d6d95fc8bc6b5d950957d48bd5e938deb229cce"
   },
   {
-   "path": "world/58__wormhole-ring.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/58__wormhole-ring.glb",
+   "set": "worlds",
    "batch": 58,
    "bytes": 1575796,
    "sha256": "68dff66e88b5e7b6e9ac75519987de2301ceac1b885d4c43e73a6119f175672e"
   },
   {
-   "path": "world/59__decision-tree.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/59__decision-tree.glb",
+   "set": "worlds",
    "batch": 59,
    "bytes": 1673864,
    "sha256": "338ad6a21f9ca20aafc6584cd51e909921e7694a5b291980b5af91cb6a167c49"
   },
   {
-   "path": "world/59__feedback-loop.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/59__feedback-loop.glb",
+   "set": "worlds",
    "batch": 59,
    "bytes": 1627388,
    "sha256": "ba3b338d71869a2ecc669efd8d9c389c0389a05302ab83498ece19a6e1f702fe"
   },
   {
-   "path": "world/59__instrument-wall.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/59__instrument-wall.glb",
+   "set": "worlds",
    "batch": 59,
    "bytes": 679124,
    "sha256": "3895368356ece40552ac01c54a2e53c1e0b7b7b85c812ebda5e7ea16ed9c19de"
   },
   {
-   "path": "world/60__constructor-bee.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/60__constructor-bee.glb",
+   "set": "worlds",
    "batch": 60,
    "bytes": 1626020,
    "sha256": "a1361542421328c1678cdb566dd32cd7a56899d28effd77d2ba25f4d7868462f"
   },
   {
-   "path": "world/60__hive-tower-rise.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/60__hive-tower-rise.glb",
+   "set": "worlds",
    "batch": 60,
    "bytes": 1878604,
    "sha256": "10956f1bec846111256a87ee378ccf05e7311bbd2d384464467bd83a0cee894f"
   },
   {
-   "path": "world/60__honeycomb-city.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/60__honeycomb-city.glb",
+   "set": "worlds",
    "batch": 60,
    "bytes": 1513424,
    "sha256": "830fdaf0100a4b67eb4b0deb70b47fa01acbbc1ea98d23a55c7a7e1d94d40789"
   },
   {
-   "path": "world/61__chiplet-array.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/61__chiplet-array.glb",
+   "set": "worlds",
    "batch": 61,
    "bytes": 1161120,
    "sha256": "e531dfad96d482d46ecb3ea9951c9ba2a24b08e4ba429307f1669c0d10d07d11"
   },
   {
-   "path": "world/61__hbm-tower.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/61__hbm-tower.glb",
+   "set": "worlds",
    "batch": 61,
    "bytes": 1220468,
    "sha256": "c053f381a6ae021d35b9546c8ba81cc8d373b66b0bbc702d5918fed591300567"
   },
   {
-   "path": "world/61__heatsink-forest.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/61__heatsink-forest.glb",
+   "set": "worlds",
    "batch": 61,
    "bytes": 1570416,
    "sha256": "f7ce192dbbcfde84cc0a8fa1bde921fd919adb1995de76e60872c2adf4ecc2a3"
   },
   {
-   "path": "world/61__socket-crown.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/61__socket-crown.glb",
+   "set": "worlds",
    "batch": 61,
    "bytes": 2008816,
    "sha256": "20c9418654e15df894af7c877cf6b0cff252a0ac216185e6e99765780fd108ce"
   },
   {
-   "path": "world/61__wafer-moon.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/61__wafer-moon.glb",
+   "set": "worlds",
    "batch": 61,
    "bytes": 1711816,
    "sha256": "d90d7e7444fad15f71dc6b2983f012b02cdc661a592f42e0f438352e9782d23f"
   },
   {
-   "path": "world/62__chart-peaks.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/62__chart-peaks.glb",
+   "set": "worlds",
    "batch": 62,
    "bytes": 1461656,
    "sha256": "b41b8089fb7c076c051331ee57a93d255ab0fd23efc1c7f1e657bc1d74f57743"
   },
   {
-   "path": "world/62__clock-orbit.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/62__clock-orbit.glb",
+   "set": "worlds",
    "batch": 62,
    "bytes": 1371704,
    "sha256": "f26c52e7248b8ee62df5f5dea0a1e5b643a5d29e71db80e5f248996597dd0e57"
   },
   {
-   "path": "world/62__query-prism.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/62__query-prism.glb",
+   "set": "worlds",
    "batch": 62,
    "bytes": 796956,
    "sha256": "874539e9aecc04f4c43ba891b3dc439bab583dcb9972ce05324497435f804936"
   },
   {
-   "path": "world/62__signal-spire.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/62__signal-spire.glb",
+   "set": "worlds",
    "batch": 62,
    "bytes": 1027332,
    "sha256": "313337cb9b2f91d8f1aefdb7177e480a8401ce6912fc200b7b7bace641a2affe"
   },
   {
-   "path": "world/62__telemetry-globe.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/62__telemetry-globe.glb",
+   "set": "worlds",
    "batch": 62,
    "bytes": 1392680,
    "sha256": "721ca69d62166f777e17a5c5096e97662d45e1dc34f7ecb36038ba9589be7306"
   },
   {
-   "path": "world/63__buoy-cluster.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/63__buoy-cluster.glb",
+   "set": "worlds",
    "batch": 63,
    "bytes": 979088,
    "sha256": "7f0ca584ac1d8b27185b2550f3e111d8e1364b2c9264911a16a5b4d7396763da"
   },
   {
-   "path": "world/63__cable-landing-station.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/63__cable-landing-station.glb",
+   "set": "worlds",
    "batch": 63,
    "bytes": 1770016,
    "sha256": "d7dd0a1aa8b1b6b5ec4c9feb322a6ceb38c455c544bdf86a193ff7e996940268"
   },
   {
-   "path": "world/63__coral-circuit.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/63__coral-circuit.glb",
+   "set": "worlds",
    "batch": 63,
    "bytes": 1685584,
    "sha256": "ce03bdf02af37d124b1c21af71fb79baa75369a8126e8009b7f75e80b0f277a7"
   },
   {
-   "path": "world/63__deep-sea-drone.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/63__deep-sea-drone.glb",
+   "set": "worlds",
    "batch": 63,
    "bytes": 1152252,
    "sha256": "fd37c40b01ee0f82dfeebcc33e0f25b159f1a2733ee28e164362cfd129392e18"
   },
   {
-   "path": "world/63__pressure-sphere.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/63__pressure-sphere.glb",
+   "set": "worlds",
    "batch": 63,
    "bytes": 772036,
    "sha256": "0a87c863dbc0f37b2a40a88575ad0191dfe2d4ef5bd800eabf6ac12f484c771a"
   },
   {
-   "path": "world/63__seabed-hex-vents.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/63__seabed-hex-vents.glb",
+   "set": "worlds",
    "batch": 63,
    "bytes": 1035828,
    "sha256": "72ea6974bcb2224f28b10f4e887d8070aa81d87d90707932e99dba4a475881b3"
   },
   {
-   "path": "world/64__asteroid-drill.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/64__asteroid-drill.glb",
+   "set": "worlds",
    "batch": 64,
    "bytes": 2036840,
    "sha256": "b059427ef4fa7cfa703635a90c3aa8102b7fc03f177432e0f2979f08cfc050ed"
   },
   {
-   "path": "world/64__coms-dish-array.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/64__coms-dish-array.glb",
+   "set": "worlds",
    "batch": 64,
    "bytes": 1717408,
    "sha256": "7bc3e307415e0ea4ef8fb25540137946788489d225db382075c1ca29d85a19cd"
   },
   {
-   "path": "world/64__lunar-hive.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/64__lunar-hive.glb",
+   "set": "worlds",
    "batch": 64,
    "bytes": 1582276,
    "sha256": "cb9633b2cdebbb756ea35895704f51d4cd7369c2287f9175959595b24967ece6"
   },
   {
-   "path": "world/64__orbital-ring.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/64__orbital-ring.glb",
+   "set": "worlds",
    "batch": 64,
    "bytes": 1288100,
    "sha256": "32b91fcd3c18154874361e1180577e990a9aaba902219696f72da654f2060bf0"
   },
   {
-   "path": "world/64__satellite-bee.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/64__satellite-bee.glb",
+   "set": "worlds",
    "batch": 64,
    "bytes": 1185016,
    "sha256": "333d1f05cbcb7a8a34d44da75a01a82d40d2112b1a1b3a1aabf4f5282d6c65a3"
   },
   {
-   "path": "world/64__star-tracker.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/64__star-tracker.glb",
+   "set": "worlds",
    "batch": 64,
    "bytes": 1201916,
    "sha256": "888a29c8f89e72f9710151a23f0d1051e5fe70262e6c9a21bb28f9ba1408a807"
   },
   {
-   "path": "world/65__bloch-globe.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/65__bloch-globe.glb",
+   "set": "worlds",
    "batch": 65,
    "bytes": 789576,
    "sha256": "fd2928ca06dac4de0189351ed6e4513770792e222707853ae08e71aec635554e"
   },
   {
-   "path": "world/65__cryostat-chandelier.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/65__cryostat-chandelier.glb",
+   "set": "worlds",
    "batch": 65,
    "bytes": 1698524,
    "sha256": "ee8e8e374b3d52b53ffd32ce0ff60122cf0afdaaee365817466402e67bce6928"
   },
   {
-   "path": "world/65__dilution-plate-stack.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/65__dilution-plate-stack.glb",
+   "set": "worlds",
    "batch": 65,
    "bytes": 1556740,
    "sha256": "fad7077a81d566dd7f4917c7de49fcb52708e3d9ecb4a7d3883e7b8b7f168e94"
   },
   {
-   "path": "world/65__qubit-array-skyscraper.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/65__qubit-array-skyscraper.glb",
+   "set": "worlds",
    "batch": 65,
    "bytes": 817192,
    "sha256": "32537dd649fcbbc76e5719619dbfca2f4d5fc2ec7ad83541b39be6728c9bbe83"
   },
   {
-   "path": "world/65__qubit-ring.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/65__qubit-ring.glb",
+   "set": "worlds",
    "batch": 65,
    "bytes": 1936632,
    "sha256": "20a48dc37d8ca475674b1918954cf54d03bb9100d3564ca3c56118cdf9dd4d08"
   },
   {
-   "path": "world/65__vacuum-chamber.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/65__vacuum-chamber.glb",
+   "set": "worlds",
    "batch": 65,
    "bytes": 1141148,
    "sha256": "05e1c73ad7c165f858daf668f976025a6dcad3109c6f279b441cb9812a49a24a"
   },
   {
-   "path": "world/66__cron-wheel.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/66__cron-wheel.glb",
+   "set": "worlds",
    "batch": 66,
    "bytes": 1870616,
    "sha256": "26c3bdfda5df616b51ff54ee69a4fe16b645531041f29be152d573d965804a38"
   },
   {
-   "path": "world/66__memory-vault.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/66__memory-vault.glb",
+   "set": "worlds",
    "batch": 66,
    "bytes": 1441516,
    "sha256": "1614e76cc7c5a03606a1d9f3671591aa52e8c35362fdfe177e67025e9577641c"
   },
   {
-   "path": "world/66__orchestrator-desk.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/66__orchestrator-desk.glb",
+   "set": "worlds",
    "batch": 66,
    "bytes": 1289192,
    "sha256": "728ebdee841c7ba146eda244d3736b0c05d2366c796c5008ac8afd87e549d1f7"
   },
   {
-   "path": "world/66__planning-tree.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/66__planning-tree.glb",
+   "set": "worlds",
    "batch": 66,
    "bytes": 1034028,
    "sha256": "c7e83f273b7478afde435bc7a2088a6cc61441ee433b3bd61dab3c0fb2d5656a"
   },
   {
-   "path": "world/66__reflection-loop.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/66__reflection-loop.glb",
+   "set": "worlds",
    "batch": 66,
    "bytes": 1155256,
    "sha256": "8832a2459b11fd6040b7f34d1969c18a80855bf466064e8182515186a1ea8489"
   },
   {
-   "path": "world/66__sandbox-cage.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/66__sandbox-cage.glb",
+   "set": "worlds",
    "batch": 66,
    "bytes": 1511364,
    "sha256": "62f8e743bae70dbc50e839e4c5d711cdc34b15dd5046ca13deb1dfec47c5abb8"
   },
   {
-   "path": "world/67__holographic-stage.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/67__holographic-stage.glb",
+   "set": "worlds",
    "batch": 67,
    "bytes": 1289216,
    "sha256": "245119cf881f904c811c5857475cae31e6b48c953f73c4fdddae8d9e18b0fab7"
   },
   {
-   "path": "world/67__mesh-viewport.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/67__mesh-viewport.glb",
+   "set": "worlds",
    "batch": 67,
    "bytes": 1015336,
    "sha256": "7b058ad07b69914aaeacc70de0b3a35801f5006a8ba51f3f31738c6dbc500624"
   },
   {
-   "path": "world/67__portal-rooms.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/67__portal-rooms.glb",
+   "set": "worlds",
    "batch": 67,
    "bytes": 1412136,
    "sha256": "31bd661a813c5c2aa0e2907692527d5598bd2c280db9405d4f4a9332f5d0fc68"
   },
   {
-   "path": "world/67__terrain-editor.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/67__terrain-editor.glb",
+   "set": "worlds",
    "batch": 67,
    "bytes": 1446700,
    "sha256": "135f4fe61534e14c8a1b1a2aec3be6e40e65556d1de05ebddfcca3c26431b6a8"
   },
   {
-   "path": "world/67__volumetric-capture.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/67__volumetric-capture.glb",
+   "set": "worlds",
    "batch": 67,
    "bytes": 1399556,
    "sha256": "a28ba4bdb3bbf5ecaa1c2c2431671f11113c3b6b1e1ba7fedb0b8fe3c6936826"
   },
   {
-   "path": "world/67__vr-headset-bee.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/67__vr-headset-bee.glb",
+   "set": "worlds",
    "batch": 67,
    "bytes": 1355356,
    "sha256": "1768d6e8b4534527748e6651bc5f699a4480146fa908a99a92ebc0a2de67674d"
   },
   {
-   "path": "world/68__block-forge.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/68__block-forge.glb",
+   "set": "worlds",
    "batch": 68,
    "bytes": 710452,
    "sha256": "80af6b567c154355c59fef0c747f27c656c561ac2f0c52d970fecf84795f40aa"
   },
   {
-   "path": "world/68__genesis-block.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/68__genesis-block.glb",
+   "set": "worlds",
    "batch": 68,
    "bytes": 980120,
    "sha256": "2f833b0e18c11d3406932a7cf978d10d8858ca17d500302d7494daffb28679ee"
   },
   {
-   "path": "world/68__hash-lock.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/68__hash-lock.glb",
+   "set": "worlds",
    "batch": 68,
    "bytes": 1174248,
    "sha256": "6f0991130c8d6827d996d2924fe93097c72d3210428117dc3d1049ee2a31df96"
   },
   {
-   "path": "world/68__merkle-tree-crystal.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/68__merkle-tree-crystal.glb",
+   "set": "worlds",
    "batch": 68,
    "bytes": 1164760,
    "sha256": "d2131154f5253c9a613c709286ad3bf9131e225606e539085685e22535e025b3"
   },
   {
-   "path": "world/68__token-stack.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/68__token-stack.glb",
+   "set": "worlds",
    "batch": 68,
    "bytes": 1347840,
    "sha256": "5e96bc06767c0bac51b00fbb6a01bd5610bb7c680cb7a9c871207f2010927f24"
   },
   {
-   "path": "world/68__wallet-vault.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/68__wallet-vault.glb",
+   "set": "worlds",
    "batch": 68,
    "bytes": 1280516,
    "sha256": "88460c3c965aeef591d3144bd83f02728e34129c2cb2eddd3c51c59504a60243"
   },
   {
-   "path": "world/69__basketball-hex.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/69__basketball-hex.glb",
+   "set": "worlds",
    "batch": 69,
    "bytes": 931616,
    "sha256": "2efadd1bd164fefd244a1a7f64dba2da251b75cbeb868101cde5fcf7d5402794"
   },
   {
-   "path": "world/69__esports-arena.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/69__esports-arena.glb",
+   "set": "worlds",
    "batch": 69,
    "bytes": 1044820,
    "sha256": "fff6c68d5caa37ce4bd4962a59ae2ca8305ade0a918339ff9cb72d9f0503ac20"
   },
   {
-   "path": "world/69__game-controller-hive.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/69__game-controller-hive.glb",
+   "set": "worlds",
    "batch": 69,
    "bytes": 842528,
    "sha256": "ad4263a94e870e4df9f84adb22ba37b8a254b0d81d494567228defc66ee7f33e"
   },
   {
-   "path": "world/69__scoreboard-ring.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/69__scoreboard-ring.glb",
+   "set": "worlds",
    "batch": 69,
    "bytes": 734928,
    "sha256": "a50b13f1a91c9c943945c2ecf4aa4657c0cb1686f5e6d5a58231e1d5d989dc7d"
   },
   {
-   "path": "world/69__stadium-hive.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/69__stadium-hive.glb",
+   "set": "worlds",
    "batch": 69,
    "bytes": 1485856,
    "sha256": "c1d8db6e1a12b8d1938e196322645adbbc45ec6422cacb5ab2c45ff4abaaaed2"
   },
   {
-   "path": "world/69__trophy-hex.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/69__trophy-hex.glb",
+   "set": "worlds",
    "batch": 69,
    "bytes": 683472,
    "sha256": "f6ce42343d363ac4963aca067d02915dc8c2f546bebfe97547ad501bde10f0be"
   },
   {
-   "path": "world/70__battery-honeycomb.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/70__battery-honeycomb.glb",
+   "set": "worlds",
    "batch": 70,
    "bytes": 1223500,
    "sha256": "4b6b0f87ab31c5a0d8c3c8d0d185f393fa7d4a8817e518ec97b0e208dc3e378d"
   },
   {
-   "path": "world/70__rooftop-edge-node.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/70__rooftop-edge-node.glb",
+   "set": "worlds",
    "batch": 70,
    "bytes": 1259340,
    "sha256": "c890d5c1b0a0bf457087a1a588577af12c02989c0a2d9092c02e5ab6182a7473"
   },
   {
-   "path": "world/70__solar-roof-hex.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/70__solar-roof-hex.glb",
+   "set": "worlds",
    "batch": 70,
    "bytes": 1259464,
    "sha256": "43ff81b85a7aa0856a16174340475b3f5e879ea567bfc184d4cc2b12cca1112b"
   },
   {
-   "path": "world/70__substation-hive.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/70__substation-hive.glb",
+   "set": "worlds",
    "batch": 70,
    "bytes": 1318280,
    "sha256": "094c6feddf9a152707cfd30d4fa9c9afb71bad0b905c56f32f5de1df0ebfa167"
   },
   {
-   "path": "world/70__transformer-perch.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/70__transformer-perch.glb",
+   "set": "worlds",
    "batch": 70,
    "bytes": 1449324,
    "sha256": "d440db28f00f0f2f62b612f05d6a79d70ae681291371493f3a9ba56d6b40b413"
   },
   {
-   "path": "world/70__turbine-hive.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/70__turbine-hive.glb",
+   "set": "worlds",
    "batch": 70,
    "bytes": 833548,
    "sha256": "d2969e83e56f6f0c69e1b73d9616961c79ab0535fb90978ee328e4476236d6c9"
   },
   {
-   "path": "world/71__albino-bust.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/71__albino-bust.glb",
+   "set": "worlds",
    "batch": 71,
    "bytes": 1762580,
    "sha256": "6e6eb3ba6c0b3488b8541b10c0de93526c9dcf056d533418385490ac779a1944"
   },
   {
-   "path": "world/71__albino-cocoon.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/71__albino-cocoon.glb",
+   "set": "worlds",
    "batch": 71,
    "bytes": 1019272,
    "sha256": "c3f701a49339cec5ece0c34782b99f19b04c6e60be588eaa1e4436a2fb42fbfa"
   },
   {
-   "path": "world/71__albino-crouch.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/71__albino-crouch.glb",
+   "set": "worlds",
    "batch": 71,
    "bytes": 1386120,
    "sha256": "f8996341b0159bdb80bbc8d54ca90dc1aeefd2f6d8766dcdf575016177a20f54"
   },
   {
-   "path": "world/72__gold-bust.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/72__gold-bust.glb",
+   "set": "worlds",
    "batch": 72,
    "bytes": 1935920,
    "sha256": "a9c890670dc4ed2691bc49f9f36069a134cf17cb595d592bec422b3b20f29bcf"
   },
   {
-   "path": "world/72__gold-hex-crown-bust.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/72__gold-hex-crown-bust.glb",
+   "set": "worlds",
    "batch": 72,
    "bytes": 1817956,
    "sha256": "0a3bf0a25592318edb8844c462e98b3d8846599bfcfef6d3f2d50f81f8152b44"
   },
   {
-   "path": "world/72__gold-throne.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/72__gold-throne.glb",
+   "set": "worlds",
    "batch": 72,
    "bytes": 1925328,
    "sha256": "5b879345ad595c5bddb80952aa570139a007c089f7df1775a879a64422e2e035"
   },
   {
-   "path": "world/73__crimson-bust.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/73__crimson-bust.glb",
+   "set": "worlds",
    "batch": 73,
    "bytes": 1809368,
    "sha256": "7a13dd23ecaf1a22830c66cc7f45a07dd8c461d25a60e8b40d569f33c0c0ce91"
   },
   {
-   "path": "world/73__crimson-crouch.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/73__crimson-crouch.glb",
+   "set": "worlds",
    "batch": 73,
    "bytes": 1462972,
    "sha256": "85069d441b9d441d7fe80ff939bc2bde8ca3e582f8d43066fa704b10a2481c9a"
   },
   {
-   "path": "world/73__crimson-heart-core.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/73__crimson-heart-core.glb",
+   "set": "worlds",
    "batch": 73,
    "bytes": 1483700,
    "sha256": "f3128246daf5c22de6c6713bfb357327946fc80ba57fe74956323bf398bb356c"
   },
   {
-   "path": "world/74__cyan-bust.glb",
-   "set": "world",
+   "path": "worlds/edgeworld/assets/glb/74__cyan-bust.glb",
+   "set": "worlds",
    "batch": 74,
    "bytes": 1721952,
    "sha256": "7690d5ba936114ecb0a432194c277475436a5f52d23abc3ba4d071300e004cb2"
+  },
+  {
+   "path": "worlds/edgeworld/assets/glb/74__cyan-crouch.glb",
+   "set": "worlds",
+   "batch": 74,
+   "bytes": 1166408,
+   "sha256": "ab3b835ef081c4868f5c9d248868b1a74b58c681d709bf1ceab66a1a90c0defe"
+  },
+  {
+   "path": "worlds/edgeworld/assets/glb/74__cyan-crown.glb",
+   "set": "worlds",
+   "batch": 74,
+   "bytes": 1911644,
+   "sha256": "c9a1772e1b1e491126912f3fa9410a86264514f903c7bc7f88e4ae3ea00d0859"
+  },
+  {
+   "path": "worlds/edgeworld/assets/glb/75__chimera-bust.glb",
+   "set": "worlds",
+   "batch": 75,
+   "bytes": 1607136,
+   "sha256": "7cd17480bf5c066c398ecee1de726d3aad8fe79d11129938284879cda039ef2a"
+  },
+  {
+   "path": "worlds/edgeworld/assets/glb/75__chimera-crouch.glb",
+   "set": "worlds",
+   "batch": 75,
+   "bytes": 1281356,
+   "sha256": "e2bf8b1c23942daa40c7aef7d1faae38e13c069b544e268ad673e69b75e068fd"
+  },
+  {
+   "path": "worlds/edgeworld/assets/glb/75__chimera-heart-core.glb",
+   "set": "worlds",
+   "batch": 75,
+   "bytes": 1991908,
+   "sha256": "f2f9c963bf3f141e46c83049a0acf605f21a3eb5b4dbaeec44c2c143ac7ba7db"
+  },
+  {
+   "path": "worlds/edgeworld/assets/glb/76__godzilla-monument.glb",
+   "set": "worlds",
+   "batch": 76,
+   "bytes": 1531308,
+   "sha256": "e7aa366ec82b5263d9a838e013f95ec0ba8ab3de7aad451927dcd256454c59fd"
+  },
+  {
+   "path": "worlds/edgeworld/assets/glb/76__the-giant-wakes.glb",
+   "set": "worlds",
+   "batch": 76,
+   "bytes": 1401636,
+   "sha256": "e5ddc16e8f309aca832680e91f60165e5b2a4f28172803a436e1dba16af0786f"
+  },
+  {
+   "path": "worlds/edgeworld/assets/glb/76__thetazilla-portrait.glb",
+   "set": "worlds",
+   "batch": 76,
+   "bytes": 1150468,
+   "sha256": "5ef5009bf6e05a6540e8c88dec27e168712dab752273afc50a423eedff0b3ab3"
+  },
+  {
+   "path": "worlds/edgeworld/index.html",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 4032,
+   "sha256": "fd178a097fa17f174227c0645c9c316e9f4e41b809c2be363aed41996a1c6ff5"
+  },
+  {
+   "path": "worlds/edgeworld/web/env.glb",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 10219928,
+   "sha256": "555ed18eaa7791b87a5ecc6f436bde4fcd55d8f6a67e5617fdf6552c7efd2a7c"
+  },
+  {
+   "path": "worlds/edgeworld/web/index.html",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 5958,
+   "sha256": "42345fcbc40ceb8090ec49c5ccb6234e32821171ef3e06bbe491098e80909ecc"
+  },
+  {
+   "path": "worlds/edgeworld/web/vendor/jsm/loaders/GLTFLoader.js",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 110273,
+   "sha256": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44"
+  },
+  {
+   "path": "worlds/edgeworld/web/vendor/jsm/postprocessing/EffectComposer.js",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 4651,
+   "sha256": "d234e578618fa816955ebdc059c049c577e203e650e33cf22bde3f232c29e669"
+  },
+  {
+   "path": "worlds/edgeworld/web/vendor/jsm/postprocessing/MaskPass.js",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 2231,
+   "sha256": "328cf7db0da5d9be83ffe39d54b01d5ac1fddf108cc98182ddbb056f5c8b537f"
+  },
+  {
+   "path": "worlds/edgeworld/web/vendor/jsm/postprocessing/OutputPass.js",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 2524,
+   "sha256": "32f879d2179087676631c799857a885586b3cdd13b9731bd3b13f06428bd58b7"
+  },
+  {
+   "path": "worlds/edgeworld/web/vendor/jsm/postprocessing/Pass.js",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 1706,
+   "sha256": "b3c6128340eaa37e40a6a2f1b738e894c855239417d50959759b34a2b5e89f92"
+  },
+  {
+   "path": "worlds/edgeworld/web/vendor/jsm/postprocessing/RenderPass.js",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 1941,
+   "sha256": "6c9b8a539ea16e898f65e4760f14937ef9ea94043bd9842c141e0301f41903e8"
+  },
+  {
+   "path": "worlds/edgeworld/web/vendor/jsm/postprocessing/ShaderPass.js",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 1576,
+   "sha256": "3b28a1ee27e0eb96c0eab137a1f442ccf127a926904eced2d51e125ec44af781"
+  },
+  {
+   "path": "worlds/edgeworld/web/vendor/jsm/postprocessing/UnrealBloomPass.js",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 12410,
+   "sha256": "3bd23a1097af75c7002d0ffc21a6c14f45c4dd701dbaf737030dfc61fb7c64d9"
+  },
+  {
+   "path": "worlds/edgeworld/web/vendor/jsm/shaders/CopyShader.js",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 571,
+   "sha256": "4e3346db194db56a596cd074e9bdb39fb5eb52040c333e0d29dc4eb1324d3b1d"
+  },
+  {
+   "path": "worlds/edgeworld/web/vendor/jsm/shaders/LuminosityHighPassShader.js",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 1147,
+   "sha256": "9f4866f9abb2d96fd83eec46ba4bf2165b22155a7a37ff425c0f60eba18007cb"
+  },
+  {
+   "path": "worlds/edgeworld/web/vendor/jsm/shaders/OutputShader.js",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 1490,
+   "sha256": "4944cecd49c0d4d1520a4d927bde8a590fd43f041ee913252b9451855a01d0f0"
+  },
+  {
+   "path": "worlds/edgeworld/web/vendor/jsm/utils/BufferGeometryUtils.js",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 31768,
+   "sha256": "c25b7930e570e9ec56173cd3b866ec8d2e10016630db3937efb439daf1cedbf6"
+  },
+  {
+   "path": "worlds/edgeworld/web/vendor/three.module.js",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 1314681,
+   "sha256": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb"
+  },
+  {
+   "path": "worlds/edgeworld/web/viewer.js",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 17724,
+   "sha256": "8d4cdee8500413b9657bc2b6f94f2514500003ee67d96297b34b520c4389b97c"
+  },
+  {
+   "path": "worlds/edgeworld/web/world.json",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 43508,
+   "sha256": "95af3975bf6d6d9aa676d163d8060aff845ab8179f30cc33f7dabd44511e42ed"
+  },
+  {
+   "path": "worlds/edgeworld/world/renders/edgeworld_aerial.png",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 2564242,
+   "sha256": "f6d59bddaf5c12b533995b1a74dcd5a3c69097cc8a801426eff4a8a321d3d76b",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "path": "worlds/edgeworld/world/renders/edgeworld_district_abyss.png",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 2525699,
+   "sha256": "78a2db3712ae119fbe8da40f1c204a04e36eefca32ad3fbca600e9fa81f259dd",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "path": "worlds/edgeworld/world/renders/edgeworld_district_silicon.png",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 2410585,
+   "sha256": "f67127962ce921a9bb5586e84e810ce906f1ae8b90fd1c5c4e1807758db6e66b",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "path": "worlds/edgeworld/world/renders/edgeworld_hero_overview.png",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 2751224,
+   "sha256": "c1b5079df3b4474577d59734b9dbdeaa6768b1f68f586d8834738be8483c6e0b",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "path": "worlds/edgeworld/world/renders/edgeworld_ring_walk.png",
+   "set": "worlds",
+   "batch": null,
+   "bytes": 2426668,
+   "sha256": "b64d978aea7dd14fa2537a28d7667aa7e242e4a1de2eefa56c404106d1724f8a",
+   "width": 1920,
+   "height": 1080
   }
  ]
 }

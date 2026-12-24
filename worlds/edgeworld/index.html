@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Theta EdgeWorld — renders</title>
+<style>
+  :root{--ink:#04020c;--violet:#8b5cf6;--magenta:#e040fb;--cyan:#78f0ff;--ember:#ff7a18;--gold:#f5c451;--muted:#b9a7ff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--ink);color:#ece7ff;font:14px/1.5 system-ui,sans-serif}
+  header{padding:34px 40px 10px}
+  h1{margin:0;font:800 30px/1.1 system-ui;letter-spacing:.16em}
+  header p{margin:8px 0 0;color:var(--muted);font:12px/1.5 ui-monospace,monospace;letter-spacing:.06em}
+  .hero{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:18px 40px}
+  .hero figure{margin:0;border:1px solid #1d1840;border-radius:12px;overflow:hidden;background:#0b1026}
+  .hero figure:first-child{grid-column:1/-1}
+  .hero img{display:block;width:100%;height:auto}
+  figcaption{padding:8px 12px;font:11px ui-monospace,monospace;color:var(--muted);letter-spacing:.06em}
+  h2{padding:26px 40px 0;margin:0;font:700 13px system-ui;letter-spacing:.2em;color:var(--cyan);text-transform:uppercase}
+  table{border-collapse:collapse;margin:12px 40px 30px;font:12px ui-monospace,monospace}
+  th,td{padding:6px 12px;border-bottom:1px solid #191436;text-align:left}
+  th{color:var(--muted);font-weight:600}
+  .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+  .note{margin:0 40px 40px;padding:12px 16px;border-left:2px solid var(--gold);color:var(--muted);font:12px ui-monospace,monospace}
+  a{color:var(--cyan)}
+</style>
+</head>
+<body>
+<header>
+  <h1>THETA EDGEWORLD</h1>
+  <p>ThetaPollinator Research · 21 districts · every monument a Trellis2 3D asset from the concept library ·
+     walk it: <a href="web/index.html">web/</a> (serve the edgeworld folder: <code>python -m http.server 8791</code>)</p>
+</header>
+<div class="hero">
+  <figure><img src="world/renders/edgeworld_hero_overview.png" alt="EdgeWorld hero overview"><figcaption>the Hive Core and the two district rings — hero overview</figcaption></figure>
+  <figure><img src="world/renders/edgeworld_aerial.png" alt="aerial"><figcaption>aerial: 21 hex pads, radial light paths, ring roads</figcaption></figure>
+  <figure><img src="world/renders/edgeworld_ring_walk.png" alt="ring walk"><figcaption>eye level on the ring road — beacons, motes, mountain ring, orbital arcs</figcaption></figure>
+  <figure><img src="world/renders/edgeworld_district_silicon.png" alt="silicon district"><figcaption>61 Silicon Foundry — objects stand in front of the district nameplate</figcaption></figure>
+  <figure><img src="world/renders/edgeworld_district_abyss.png" alt="abyss district"><figcaption>63 Abyss Deep — pressure sphere, landing station, buoy cluster</figcaption></figure>
+</div>
+<h2>Districts</h2>
+<table id="dt"><thead><tr><th>#</th><th>District</th><th>Zone</th><th>Objects</th></tr></thead><tbody></tbody></table>
+<p class="note">Renders are EEVEE 1920×1080 with compositor bloom (~2–5 s each). The web viewer is three.js r170 (vendored):
+WASD walk, Shift run, Space jump, F fly, M district menu, pointer-lock look. Coordinates, counts and the build
+commands live in <a href="README.md">README.md</a>; placements in <a href="web/world.json">web/world.json</a>.</p>
+<script>
+fetch('web/world.json').then(r=>r.json()).then(w=>{
+  const tb=document.querySelector('#dt tbody');
+  const rows=Object.entries(w.districts).sort((a,b)=>a[0].localeCompare(b[0]));
+  for(const [n,d] of rows){
+    const c=w.objects.filter(o=>o.folder===n).length;
+    const tr=document.createElement('tr');
+    const td1=document.createElement('td'); td1.textContent=n;
+    const td2=document.createElement('td'); const dot=document.createElement('span'); dot.className='dot'; dot.style.background=d.accent; td2.append(dot, document.createTextNode(d.name));
+    const td3=document.createElement('td'); td3.textContent=d.zone_name;
+    const td4=document.createElement('td'); td4.textContent=c;
+    tr.append(td1, td2, td3, td4);
+    tb.appendChild(tr);
+  }
+}).catch(()=>{});
+</script>
+</body>
+</html>

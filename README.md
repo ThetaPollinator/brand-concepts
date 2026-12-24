@@ -19,10 +19,10 @@ See [Not affiliated](#not-affiliated).
 <!-- COUNTS:START -->
 | images (WebP) | 531 | 84.1 MB |
 | clips (MP4, 10 s) | 41 | 123.4 MB |
-| 3D models (GLB, Draco) | 101 | 472.2 MB |
-| world models (GLB) | 99 | 136.2 MB |
+| 3D models (GLB, Draco) | 107 | 504.8 MB |
+| worlds (EdgeWorld HTML + GLB) | 130 | 172.7 MB |
 | social: X header + avatars (PNG) | 7 | 6.2 MB |
-| **total** | **779** | **822.2 MB** |
+| **total** | **816** | **891.3 MB** |
 <!-- COUNTS:END -->
 
 ### Layout
