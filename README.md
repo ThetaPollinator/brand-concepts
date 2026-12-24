@@ -42,6 +42,12 @@ catalog.json                     every asset with byte size, SHA-256, batch numb
 tools/scan.py                    generic secret scan (run locally or in CI)
 ```
 
+### Updates
+
+The repository is refreshed quarterly — 1 January, 1 April, 1 July and 1 October — from the brand
+working tree. Each refresh brings in the work finished since the last one and regenerates
+`catalog.json` and the counts above in step with the files.
+
 ### Walk a world
 
 `worlds/edgeworld/` is a complete, self-contained web world (three.js r170 vendored, no build step).
