@@ -1,20 +1,20 @@
 {
  "generated": "2026-12-24",
  "counts": {
-  "image": 432,
-  "image_bytes": 65221418,
+  "image": 531,
+  "image_bytes": 84079542,
   "video": 41,
   "video_bytes": 123433225,
-  "glb": 89,
-  "glb_bytes": 396209380,
-  "world": 89,
-  "world_bytes": 119901396,
+  "glb": 101,
+  "glb_bytes": 472225264,
+  "world": 99,
+  "world_bytes": 136226564,
   "social": 7,
   "social_bytes": 6200917,
-  "total": 658,
-  "total_bytes": 710966336
+  "total": 779,
+  "total_bytes": 822165512
  },
- "total_bytes": 710966336,
+ "total_bytes": 822165512,
  "assets": [
   {
    "path": "3d/50_head-wire.glb",
@@ -638,6 +638,90 @@
    "batch": 70,
    "bytes": 1457156,
    "sha256": "75e48a26b252a7ec450c471cfbbb9a2a93ea2db23acf37ff85489668e573cc64"
+  },
+  {
+   "path": "3d/71_albino-bust.glb",
+   "set": "3d",
+   "batch": 71,
+   "bytes": 8076156,
+   "sha256": "1120f6e6ea2e89127d691fa1e912af3566f012bd2ac3730070625d1c116c5047"
+  },
+  {
+   "path": "3d/71_albino-cocoon.glb",
+   "set": "3d",
+   "batch": 71,
+   "bytes": 2522828,
+   "sha256": "c599184f9c4c54f92652f7a097ac455cd6311c42d5cb9b0ef36dd8481746f72c"
+  },
+  {
+   "path": "3d/71_albino-crouch.glb",
+   "set": "3d",
+   "batch": 71,
+   "bytes": 4746124,
+   "sha256": "93f7f5f7cbecbf5e64c2e19d1cc01942674d7f64d581d22cace6d679c1bfc3af"
+  },
+  {
+   "path": "3d/72_gold-bust.glb",
+   "set": "3d",
+   "batch": 72,
+   "bytes": 10039096,
+   "sha256": "512186f337a030dc8a62b49aa9b9a4f0d048d17c7d400022755dfbede83e6b01"
+  },
+  {
+   "path": "3d/72_gold-hex-crown-bust.glb",
+   "set": "3d",
+   "batch": 72,
+   "bytes": 7913392,
+   "sha256": "a7f1a7605cdb10120f3b03dce74de6a1ce5599402e7100cd254f624d9c038f68"
+  },
+  {
+   "path": "3d/72_gold-throne.glb",
+   "set": "3d",
+   "batch": 72,
+   "bytes": 8575316,
+   "sha256": "6323954b344c8051cfc85da84207f3e0481454a8a32170e8bad4ac2f967373a9"
+  },
+  {
+   "path": "3d/73_crimson-bust.glb",
+   "set": "3d",
+   "batch": 73,
+   "bytes": 7964000,
+   "sha256": "a1a1b3b91180cf89803dc94fbf96a463a1373b9f2f169d0d431f4e74c9706503"
+  },
+  {
+   "path": "3d/73_crimson-crouch.glb",
+   "set": "3d",
+   "batch": 73,
+   "bytes": 5570152,
+   "sha256": "d7cda08fda5aa2c7f98de7d06a084c3ab41a787b93b2548d79433ab78fd52c88"
+  },
+  {
+   "path": "3d/73_crimson-heart-core.glb",
+   "set": "3d",
+   "batch": 73,
+   "bytes": 6411720,
+   "sha256": "ea17da92b0f398bb7884a9533364111810a9083c8d170ba8e75b3828a1d14128"
+  },
+  {
+   "path": "3d/74_cyan-bust.glb",
+   "set": "3d",
+   "batch": 74,
+   "bytes": 1722484,
+   "sha256": "30866edf3dabbbf9fd745d2d243619b839bf2177996f8bdc52b914c412cac9df"
+  },
+  {
+   "path": "3d/74_cyan-crouch.glb",
+   "set": "3d",
+   "batch": 74,
+   "bytes": 3391660,
+   "sha256": "70f270d1a40a031b66a7c67ed2dc5fa177082021cfa248ffd8c0d72692f2c47d"
+  },
+  {
+   "path": "3d/74_cyan-crown.glb",
+   "set": "3d",
+   "batch": 74,
+   "bytes": 9082956,
+   "sha256": "f0d37944aa09f72f8c48fdad2101b7df6708f8a05707752c629f7a71764a4e72"
   },
   {
    "path": "clips/50_avatar-bee-neon_10s.mp4",
@@ -4929,11 +5013,902 @@
    "height": 800
   },
   {
+   "path": "images/72_gold-archway.webp",
+   "set": "images",
+   "batch": 72,
+   "bytes": 259042,
+   "sha256": "a1fad43be22591dac578372e169c314488e92f7b04c83e08c38c9925fed0dd00",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/72_gold-arena.webp",
+   "set": "images",
+   "batch": 72,
+   "bytes": 197196,
+   "sha256": "d41290dc0ad29074c814f658a11bce6eaa3e0669a796bea946dd242655cf0463",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/72_gold-bee-shoulder.webp",
+   "set": "images",
+   "batch": 72,
+   "bytes": 228048,
+   "sha256": "481cfec11bdf590c05cfdbf6a42f26474240707a1ed47e9987f8d1f353261a15",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/72_gold-bust.webp",
+   "set": "images",
+   "batch": 72,
+   "bytes": 298004,
+   "sha256": "fad835c569faa27947b61792b5bac074759cf141dae2b9456538a968ea0179cd",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/72_gold-chain-break.webp",
+   "set": "images",
+   "batch": 72,
+   "bytes": 226668,
+   "sha256": "65f91c93d68d40a0d369705f9086e9182d5ef9ee0c8d81e0fefb96bea46afb72",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/72_gold-claw-strike.webp",
+   "set": "images",
+   "batch": 72,
+   "bytes": 253510,
+   "sha256": "5ac19feddf1e4afd81c640c2eceef58dd9ae813925b25d5d344abc72b79bef15",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/72_gold-dorsal-fan.webp",
+   "set": "images",
+   "batch": 72,
+   "bytes": 218264,
+   "sha256": "f27c061bf6e1283e23e2476b5a36abcf7c5df05f0d18ba05f45bfe3881cbdc66",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/72_gold-egg.webp",
+   "set": "images",
+   "batch": 72,
+   "bytes": 188394,
+   "sha256": "a0af0034358bcebbf9efcd2d19fc0ef320bf3cfc57dfb12943b570d78585fab0",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/72_gold-hex-crown-bust.webp",
+   "set": "images",
+   "batch": 72,
+   "bytes": 240982,
+   "sha256": "afc16227510a68441cf4f05649ada2109cc9551784c34c52f00e9152249e051d",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/72_gold-jaw.webp",
+   "set": "images",
+   "batch": 72,
+   "bytes": 280858,
+   "sha256": "1a844f280979d46507529ecfbe01984c245a4645a404b519cd78baa8c0335453",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/72_gold-melt-reform.webp",
+   "set": "images",
+   "batch": 72,
+   "bytes": 205368,
+   "sha256": "aaf001b9800fa7e7e682ca055df2d4792236756416c535d09522b8afedd66b6a",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/72_gold-monitor-wall.webp",
+   "set": "images",
+   "batch": 72,
+   "bytes": 203900,
+   "sha256": "03836f889065beb1dcb5549cd31658d497d0e4b11257ccc3c94549e6ba40f875",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/72_gold-prime-inferno.webp",
+   "set": "images",
+   "batch": 72,
+   "bytes": 269170,
+   "sha256": "dd25d8ffe7e31ee0bc0f567779515058fceca9cc1c471cd03a431d2fcf4b0fa7",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/72_gold-roar-tower.webp",
+   "set": "images",
+   "batch": 72,
+   "bytes": 225758,
+   "sha256": "3aac22ca971aa815af2bad2f5ce58b866a8689e5a1933248917b7e006cff739f",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/72_gold-spire-hang.webp",
+   "set": "images",
+   "batch": 72,
+   "bytes": 175294,
+   "sha256": "898c6131caeba7d4c5a8d501cead8c38ff3a8990ac5834666d0508a28f65b2bf",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/72_gold-starmap.webp",
+   "set": "images",
+   "batch": 72,
+   "bytes": 185588,
+   "sha256": "1920db323cf3a9c812587af27009673e5a2e00fd3bd0c3da759b59f1b23b89d2",
+   "width": 1600,
+   "height": 800
+  },
+  {
    "path": "images/72_gold-throne.webp",
    "set": "images",
    "batch": 72,
    "bytes": 188960,
    "sha256": "fe1f5332f93b868eb8778d41d202f024cf353462bea47b3bd6e508419c5c715b",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/72_gold-treasury.webp",
+   "set": "images",
+   "batch": 72,
+   "bytes": 257502,
+   "sha256": "55699d23b235dd16c36e84d14e55ac5b735d04087afd11bbbe8a375b446a39e1",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/72_gold-vault-wheel.webp",
+   "set": "images",
+   "batch": 72,
+   "bytes": 221812,
+   "sha256": "b346adb6b179bb9a37391a6f434df42068fbd485bdd2ad99a5604b0e9e685e2f",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/72_qr-gold-code.webp",
+   "set": "images",
+   "batch": 72,
+   "bytes": 296580,
+   "sha256": "26e851040ad0f8417a39cd5ab926893f2a0b874252d0559cc1151e2aee05c575",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/73_crimson-arena.webp",
+   "set": "images",
+   "batch": 73,
+   "bytes": 127056,
+   "sha256": "fc9e736be926e56ecc7daa88ef9f76e897ab6ccd6faadcc4f6b004bfc695ce13",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/73_crimson-black-water.webp",
+   "set": "images",
+   "batch": 73,
+   "bytes": 182876,
+   "sha256": "4b91bc62579a39c3de2058f44239685363e57f9ec4d1c45fddcaff99afba1a82",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/73_crimson-bust.webp",
+   "set": "images",
+   "batch": 73,
+   "bytes": 246718,
+   "sha256": "374fe04cfa65c6f78da069dd7c7b53e8944d51505085759bbfb84ca7a457d19a",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/73_crimson-cathedral.webp",
+   "set": "images",
+   "batch": 73,
+   "bytes": 168780,
+   "sha256": "40cfdc58024d699a2f9de031342a3d41a510aedcaefddca63f67f40db1724b16",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/73_crimson-crouch.webp",
+   "set": "images",
+   "batch": 73,
+   "bytes": 188272,
+   "sha256": "0e88c732b2e41adc695f29dc7e53eb9973d0cc94b6e0e324aa42ea5f05d1d329",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/73_crimson-egg-clutch.webp",
+   "set": "images",
+   "batch": 73,
+   "bytes": 142058,
+   "sha256": "21a1142c96b647b3e59334779cb5d486aecef3c12f5d2ef6f3a6999d7cbfe09a",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/73_crimson-flame-breath.webp",
+   "set": "images",
+   "batch": 73,
+   "bytes": 189746,
+   "sha256": "6ce820620d0dbd034775e2d730663a930119052a24f34f3005f163e86d4ca92e",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/73_crimson-glass-desert.webp",
+   "set": "images",
+   "batch": 73,
+   "bytes": 160520,
+   "sha256": "4aff22f6891ee48b50a8bf9b776cdd0a78de3a486ce3716eb34810588ebe4732",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/73_crimson-heart-core.webp",
+   "set": "images",
+   "batch": 73,
+   "bytes": 188006,
+   "sha256": "d5f775558ee0826bd56e7af44d78d89ba952cfc3fca77cac1372cbf376a795ed",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/73_crimson-jaw.webp",
+   "set": "images",
+   "batch": 73,
+   "bytes": 234960,
+   "sha256": "e08f989204eadc5edf99e576fe08d3af8683f380e0f36820950da24a1a9f045c",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/73_crimson-petal-face.webp",
+   "set": "images",
+   "batch": 73,
+   "bytes": 183732,
+   "sha256": "63ef7634219a35a04efe1167769845690484ae2404387f05f694a7c70bb4e8c9",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/73_crimson-rampage.webp",
+   "set": "images",
+   "batch": 73,
+   "bytes": 179474,
+   "sha256": "13624f9d3839e2b0bc995bed98c60732bee8be3ae0f7dbdb95507b89612a2e6d",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/73_crimson-reactor.webp",
+   "set": "images",
+   "batch": 73,
+   "bytes": 195768,
+   "sha256": "f4f6d9cbffc467b2089fdc95489c37c135156d92cdbd8526bffd4edb55ac1605",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/73_crimson-rib-crown.webp",
+   "set": "images",
+   "batch": 73,
+   "bytes": 157180,
+   "sha256": "f3870f2927f0f9f49a2cc65d90e14b6589b6c55f4b669ce0e23d4c5f2d79eaaf",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/73_crimson-roar-bridge.webp",
+   "set": "images",
+   "batch": 73,
+   "bytes": 152284,
+   "sha256": "e8c109fd244eeff588bfc4dead75a81e250b2f5b7e878f03ce0c60e599fbd165",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/73_crimson-tendril-storm.webp",
+   "set": "images",
+   "batch": 73,
+   "bytes": 178380,
+   "sha256": "7fcaf6db067dda5897eacafb7c489932bff439c81821f376779fda50db601983",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/73_crimson-tongue-spear.webp",
+   "set": "images",
+   "batch": 73,
+   "bytes": 174694,
+   "sha256": "4086f3ba1bf053381268d4e15ebd93aaaf1298ca16285ddf5bbacddced3cff65",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/73_crimson-tower-climb.webp",
+   "set": "images",
+   "batch": 73,
+   "bytes": 173380,
+   "sha256": "f28180c5d0aef94245a6a0fa3d8b73d24e0e08c7634bfc78de845804e46ac5f4",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/73_crimson-vault-claw.webp",
+   "set": "images",
+   "batch": 73,
+   "bytes": 189056,
+   "sha256": "e1b3995981e9a4cac7ec7aff8082a40628332345dedb457bf960d29f1f6abdca",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/73_qr-crimson.webp",
+   "set": "images",
+   "batch": 73,
+   "bytes": 181444,
+   "sha256": "d274ff4f114cfb6b512b4fc7a0d5d97f0b746f34059a2ed6e82b97b4c8dd7e63",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/74_cyan-abyss-dive.webp",
+   "set": "images",
+   "batch": 74,
+   "bytes": 191774,
+   "sha256": "6cb29b74b3b0b28c1918f962ecd6b696ce4901829379a04eb95b6522789afa1c",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/74_cyan-arena.webp",
+   "set": "images",
+   "batch": 74,
+   "bytes": 140294,
+   "sha256": "32ea27139eb32be308f6f046ef72bc677315d5dbea4edf4b29ed706cc4aaf3b0",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/74_cyan-black-water.webp",
+   "set": "images",
+   "batch": 74,
+   "bytes": 163634,
+   "sha256": "e7f1f3187679e225f4a771c1b155612d29413ffc287e72d3e84d9fd7372aa098",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/74_cyan-bust.webp",
+   "set": "images",
+   "batch": 74,
+   "bytes": 222662,
+   "sha256": "e2f4575d98bd2dbb72b6e0ce34e4931462b77065ce4a2cd281924dbc89197189",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/74_cyan-cable-coil.webp",
+   "set": "images",
+   "batch": 74,
+   "bytes": 178108,
+   "sha256": "0c3690f984769d60234c8723d72e2ed4c0def2934cebe20ca6f6a16a8e0c787b",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/74_cyan-cathedral.webp",
+   "set": "images",
+   "batch": 74,
+   "bytes": 183662,
+   "sha256": "4764f21f0fa75259c8d29e913b896a1883495d2eb34f57b8b19f7a4cf6edda15",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/74_cyan-cocoon.webp",
+   "set": "images",
+   "batch": 74,
+   "bytes": 122198,
+   "sha256": "1344387cc39a863d5961e9f1c13c416029529b3af2efaffda3980599b8455822",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/74_cyan-crouch.webp",
+   "set": "images",
+   "batch": 74,
+   "bytes": 146066,
+   "sha256": "ec501da48e74ed989e7f8bc583a01b9375a3ef1fc406b36d89861f75a409dc99",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/74_cyan-crown.webp",
+   "set": "images",
+   "batch": 74,
+   "bytes": 188846,
+   "sha256": "7bc0bee3216343f427e26368f522911b1bb5388704a6ed024ecdfbca43ef5f40",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/74_cyan-data-wall.webp",
+   "set": "images",
+   "batch": 74,
+   "bytes": 236850,
+   "sha256": "8ff9d0ea0680f10a0366bf0dafe16043e638a4ef1f7cbfa4f3f8df29778ba922",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/74_cyan-dorsal-glow.webp",
+   "set": "images",
+   "batch": 74,
+   "bytes": 177968,
+   "sha256": "9189a5091e27a66b8055c40acc9a727658aa1bb0a94291da942e61a88727c2b9",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/74_cyan-egg.webp",
+   "set": "images",
+   "batch": 74,
+   "bytes": 138322,
+   "sha256": "706a58f2b031e60cfe10246f6e6d835dd071e3e5f6ee63c4c093de3cb56c83b1",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/74_cyan-grid-run.webp",
+   "set": "images",
+   "batch": 74,
+   "bytes": 194900,
+   "sha256": "23950a7870bf46413a99b9381483f4c4791feca2e288887f515b165cbb2ecdf6",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/74_cyan-jaw.webp",
+   "set": "images",
+   "batch": 74,
+   "bytes": 185722,
+   "sha256": "4124f90e3fe98da2dbe19010be4ba2562a9d40a45d02df59849052e26e60a1c9",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/74_cyan-lattice-tower.webp",
+   "set": "images",
+   "batch": 74,
+   "bytes": 133998,
+   "sha256": "7e29d830e7ed4acc169ea5daae7d386ccc686096d9a39a286e094c1c0b315e53",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/74_cyan-lightning-roar.webp",
+   "set": "images",
+   "batch": 74,
+   "bytes": 240226,
+   "sha256": "cfde3c6e201b131f739bb6e53074c1f651d258be886b1502276ebaed27924df8",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/74_cyan-rack-perch.webp",
+   "set": "images",
+   "batch": 74,
+   "bytes": 150694,
+   "sha256": "062d7322e23d5457cd76a1aa80ffcecaf8d80006d97010d524b329aac5f83a96",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/74_cyan-sonar.webp",
+   "set": "images",
+   "batch": 74,
+   "bytes": 153140,
+   "sha256": "d0d36765f69c163ee22c1367cfc42ccd6f40a280cff9893c0d8e9c8d5b91969c",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/74_cyan-storm.webp",
+   "set": "images",
+   "batch": 74,
+   "bytes": 170022,
+   "sha256": "752bed375d3091b90e5e1034c3e71eb1ce2d10c188d742b522e4e3af5542e9c5",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/74_qr-cyan.webp",
+   "set": "images",
+   "batch": 74,
+   "bytes": 273772,
+   "sha256": "5b3da17b98c7f3075ae29570cb76703c1d25ea035ea64f646d1206f2377072dd",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/75_chimera-arena.webp",
+   "set": "images",
+   "batch": 75,
+   "bytes": 211842,
+   "sha256": "042397a1b96eb4e88d0896d080a04479bbf097f8500552e6a964d64306079c42",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/75_chimera-bridge.webp",
+   "set": "images",
+   "batch": 75,
+   "bytes": 159320,
+   "sha256": "98da09d7f81f8491ff1f893925da001acbf6d7ada0c55f747354adb4f1ef589c",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/75_chimera-bust.webp",
+   "set": "images",
+   "batch": 75,
+   "bytes": 153716,
+   "sha256": "a9063a29c3d33203fe3b5a9b2c40ab7b17ed11118e830d9af5b0a77783e7fe43",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/75_chimera-cathedral.webp",
+   "set": "images",
+   "batch": 75,
+   "bytes": 151356,
+   "sha256": "a8b5212cfb630efa75dc28e7d2ab25167f246ebf971dc09731bd404809569f64",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/75_chimera-charge.webp",
+   "set": "images",
+   "batch": 75,
+   "bytes": 138550,
+   "sha256": "ae670ae7a35f973d41d24bc2c380f5ae077af5217050d708fe458ce0522a628c",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/75_chimera-cocoon.webp",
+   "set": "images",
+   "batch": 75,
+   "bytes": 162678,
+   "sha256": "ca9ac41627d59b4f00f6558a20eff6814855420cbb690e2da441821b93a74a60",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/75_chimera-crouch.webp",
+   "set": "images",
+   "batch": 75,
+   "bytes": 158294,
+   "sha256": "1bce72516e3f868d2b0716b791e07c3b6d5d7748e6375f95f622272ddcf47474",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/75_chimera-crown.webp",
+   "set": "images",
+   "batch": 75,
+   "bytes": 221296,
+   "sha256": "4dabc3b13a464935ed8067d4cf02763b54b4549dd29ff8a68c676c6e74169272",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/75_chimera-egg.webp",
+   "set": "images",
+   "batch": 75,
+   "bytes": 180036,
+   "sha256": "6676868e92c2956a07919f0e2c0a11f81c1188a5cf1e8e52f8d8c9555ec4e8c1",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/75_chimera-heart-core.webp",
+   "set": "images",
+   "batch": 75,
+   "bytes": 158766,
+   "sha256": "54d1b8b65862a6cbb210c2232cd37ab6de4c4222e043ef34e78ecfb2a0bd2179",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/75_chimera-jaw.webp",
+   "set": "images",
+   "batch": 75,
+   "bytes": 221864,
+   "sha256": "2077f0f01186d1ec15fab8a84d83a3df62721953fcbbe51930fba1ba83c7f433",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/75_chimera-monument.webp",
+   "set": "images",
+   "batch": 75,
+   "bytes": 99308,
+   "sha256": "e3cb588e26b31c4c52c3f343bdde6b6ed1b4a8ec7abcbfa28656acf870f0e3a5",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/75_chimera-reactor.webp",
+   "set": "images",
+   "batch": 75,
+   "bytes": 181874,
+   "sha256": "8d5833aea351abb05925aaf08d8e8c9d9f3b7939611d005afbe3ba1654d5143c",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/75_chimera-roar.webp",
+   "set": "images",
+   "batch": 75,
+   "bytes": 231172,
+   "sha256": "dbc582b08da40507fce41afb9f37c240d16ef90c36dba66f353450b6be0a7ff5",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/75_chimera-split.webp",
+   "set": "images",
+   "batch": 75,
+   "bytes": 244266,
+   "sha256": "f87c393c059693b8accb77a19bae01c9da3d4e56e8e85431141de99928518c16",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/75_chimera-storm.webp",
+   "set": "images",
+   "batch": 75,
+   "bytes": 263120,
+   "sha256": "a44a2c3b57c32a9ee897524f63c8b063df5fff6f7a91e9a117691a619ce23b58",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/75_chimera-throne.webp",
+   "set": "images",
+   "batch": 75,
+   "bytes": 178972,
+   "sha256": "9432ffdfc193bfc80bbddea6abee4abc16603dadf188864f910e617b17052bdb",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/75_chimera-twin.webp",
+   "set": "images",
+   "batch": 75,
+   "bytes": 255934,
+   "sha256": "ea03d07f87ee19b3a1058761e99152ee774ed565fc13d89ad6b3f6049242ddcc",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/75_chimera-vault.webp",
+   "set": "images",
+   "batch": 75,
+   "bytes": 188252,
+   "sha256": "c84639f4865eec51ae2f09d1a16e9670dcc340223a785784bc82871387badd98",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/75_qr-chimera.webp",
+   "set": "images",
+   "batch": 75,
+   "bytes": 210052,
+   "sha256": "c1693acf5bf2a86489e813617152365e5ebe30bd985e3be7118b5e3a03f8e06d",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/76_atomic-breath-gpu.webp",
+   "set": "images",
+   "batch": 76,
+   "bytes": 204510,
+   "sha256": "6be9141008e24b7ddab49237f7ff381973a33e02faa8fe448806ee2b7c752508",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/76_atomic-pulse-tower.webp",
+   "set": "images",
+   "batch": 76,
+   "bytes": 113472,
+   "sha256": "e3f4100a7f6684a28866d533387c0e97b7e6dc0936b31f452ba0c27768b4293c",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/76_chain-of-chains.webp",
+   "set": "images",
+   "batch": 76,
+   "bytes": 169226,
+   "sha256": "c1ba59cca2fdb0d94b7a965014007f0300357628cb293594cfb90fd1f6b094d5",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/76_edgecloud-summit.webp",
+   "set": "images",
+   "batch": 76,
+   "bytes": 161616,
+   "sha256": "31d208790edfc6baeff4de9a9c53b8fcc5bb0bff84eda809bc0848c45c36b4fd",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/76_elite-edge-nodes.webp",
+   "set": "images",
+   "batch": 76,
+   "bytes": 131638,
+   "sha256": "84a7199774708ae22372aea48327aff727ab4f0a43b689b9177ef4f86f584a11",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/76_fleet-horizon.webp",
+   "set": "images",
+   "batch": 76,
+   "bytes": 252712,
+   "sha256": "ff4693234a69034b90c8dced6ef9bc55e67d46538a86829f2c2483e7ac597566",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/76_godzilla-dormant.webp",
+   "set": "images",
+   "batch": 76,
+   "bytes": 164348,
+   "sha256": "102f12156bdebb9fce1608b4fc1098f867d5da09d228f77834805251c3c9dcb2",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/76_godzilla-globe.webp",
+   "set": "images",
+   "batch": 76,
+   "bytes": 169476,
+   "sha256": "282b8a9aa8ade623b95808234b390fe80391776a9f14a6394eff7e19a99a25dc",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/76_godzilla-monument.webp",
+   "set": "images",
+   "batch": 76,
+   "bytes": 173350,
+   "sha256": "1eee3df219f7c6cc7a9ff31fce3b13209439a2a2f53fc35bc57450f9785204cb",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/76_godzilla-roar-theta.webp",
+   "set": "images",
+   "batch": 76,
+   "bytes": 186604,
+   "sha256": "7221d2d0429d24b4ed10c1e2af1f2142e9ba26aa1499541049511d0bca3d4dcf",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/76_guardian-ring.webp",
+   "set": "images",
+   "batch": 76,
+   "bytes": 117686,
+   "sha256": "eed354786df6bd02d47e1ef01a122b48ac7901a9fa93fbbbf804c7aa428ba118",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/76_mainnet-emergence.webp",
+   "set": "images",
+   "batch": 76,
+   "bytes": 210346,
+   "sha256": "97a1d4b25c9811256b2e91481f3344ae21ba52c8a9e97565b8582a86d39fd323",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/76_mechakaiju-steel.webp",
+   "set": "images",
+   "batch": 76,
+   "bytes": 123754,
+   "sha256": "49981f63ca9f2a8474698a655b39f2cc8cbd543918a217d2a262424277a2df7c",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/76_metachain-crown.webp",
+   "set": "images",
+   "batch": 76,
+   "bytes": 140372,
+   "sha256": "d2d08a0824745c58d4f889987f878c3b526d58827eaadb947395ec1a9034cd4c",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/76_mothra-swarm.webp",
+   "set": "images",
+   "batch": 76,
+   "bytes": 146132,
+   "sha256": "e9f077ef07efefaef19ead3ca4c50a9c60527616922b35a42949130418e60eff",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/76_storm-sea-wake.webp",
+   "set": "images",
+   "batch": 76,
+   "bytes": 219992,
+   "sha256": "432a36fa46f6a72172c67c38a4e1019c3d19bbce33aa1fd5d93bf6e1c9c584fa",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/76_tfuel-ember-spines.webp",
+   "set": "images",
+   "batch": 76,
+   "bytes": 181226,
+   "sha256": "3252848a65ae56cbd10aa6770c3500f02de752970c4a362d2509d42b253cadbc",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/76_the-giant-wakes.webp",
+   "set": "images",
+   "batch": 76,
+   "bytes": 219160,
+   "sha256": "2ec0766189141f42c17cdfc1db859c8425316f92b3d09b910653c41769dd3211",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/76_thetazilla-gold.webp",
+   "set": "images",
+   "batch": 76,
+   "bytes": 202546,
+   "sha256": "d87afdd4ed069687edb175582fd1f04092af1ea77f15900fec0f2e143702f950",
+   "width": 1600,
+   "height": 800
+  },
+  {
+   "path": "images/76_thetazilla-portrait.webp",
+   "set": "images",
+   "batch": 76,
+   "bytes": 180110,
+   "sha256": "76d0a58e3430891ec564bdbb9df71c4007516b6007426d1a79666f920a1eb4a6",
    "width": 1600,
    "height": 800
   },
@@ -5622,6 +6597,76 @@
    "batch": 70,
    "bytes": 833548,
    "sha256": "d2969e83e56f6f0c69e1b73d9616961c79ab0535fb90978ee328e4476236d6c9"
+  },
+  {
+   "path": "world/71__albino-bust.glb",
+   "set": "world",
+   "batch": 71,
+   "bytes": 1762580,
+   "sha256": "6e6eb3ba6c0b3488b8541b10c0de93526c9dcf056d533418385490ac779a1944"
+  },
+  {
+   "path": "world/71__albino-cocoon.glb",
+   "set": "world",
+   "batch": 71,
+   "bytes": 1019272,
+   "sha256": "c3f701a49339cec5ece0c34782b99f19b04c6e60be588eaa1e4436a2fb42fbfa"
+  },
+  {
+   "path": "world/71__albino-crouch.glb",
+   "set": "world",
+   "batch": 71,
+   "bytes": 1386120,
+   "sha256": "f8996341b0159bdb80bbc8d54ca90dc1aeefd2f6d8766dcdf575016177a20f54"
+  },
+  {
+   "path": "world/72__gold-bust.glb",
+   "set": "world",
+   "batch": 72,
+   "bytes": 1935920,
+   "sha256": "a9c890670dc4ed2691bc49f9f36069a134cf17cb595d592bec422b3b20f29bcf"
+  },
+  {
+   "path": "world/72__gold-hex-crown-bust.glb",
+   "set": "world",
+   "batch": 72,
+   "bytes": 1817956,
+   "sha256": "0a3bf0a25592318edb8844c462e98b3d8846599bfcfef6d3f2d50f81f8152b44"
+  },
+  {
+   "path": "world/72__gold-throne.glb",
+   "set": "world",
+   "batch": 72,
+   "bytes": 1925328,
+   "sha256": "5b879345ad595c5bddb80952aa570139a007c089f7df1775a879a64422e2e035"
+  },
+  {
+   "path": "world/73__crimson-bust.glb",
+   "set": "world",
+   "batch": 73,
+   "bytes": 1809368,
+   "sha256": "7a13dd23ecaf1a22830c66cc7f45a07dd8c461d25a60e8b40d569f33c0c0ce91"
+  },
+  {
+   "path": "world/73__crimson-crouch.glb",
+   "set": "world",
+   "batch": 73,
+   "bytes": 1462972,
+   "sha256": "85069d441b9d441d7fe80ff939bc2bde8ca3e582f8d43066fa704b10a2481c9a"
+  },
+  {
+   "path": "world/73__crimson-heart-core.glb",
+   "set": "world",
+   "batch": 73,
+   "bytes": 1483700,
+   "sha256": "f3128246daf5c22de6c6713bfb357327946fc80ba57fe74956323bf398bb356c"
+  },
+  {
+   "path": "world/74__cyan-bust.glb",
+   "set": "world",
+   "batch": 74,
+   "bytes": 1721952,
+   "sha256": "7690d5ba936114ecb0a432194c277475436a5f52d23abc3ba4d071300e004cb2"
   }
  ]
 }

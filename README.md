@@ -17,12 +17,12 @@ See [Not affiliated](#not-affiliated).
 | set | files | size |
 |---|---|---|
 <!-- COUNTS:START -->
-| images (WebP) | 432 | 65.2 MB |
+| images (WebP) | 531 | 84.1 MB |
 | clips (MP4, 10 s) | 41 | 123.4 MB |
-| 3D models (GLB, Draco) | 89 | 396.2 MB |
-| world models (GLB) | 89 | 119.9 MB |
+| 3D models (GLB, Draco) | 101 | 472.2 MB |
+| world models (GLB) | 99 | 136.2 MB |
 | social: X header + avatars (PNG) | 7 | 6.2 MB |
-| **total** | **658** | **711.0 MB** |
+| **total** | **779** | **822.2 MB** |
 <!-- COUNTS:END -->
 
 ### Layout
@@ -69,8 +69,12 @@ Counts per concept batch. The assets themselves sit in the collated folders abov
 | 68 | 20 | 3 | 6 |
 | 69 | 20 | 3 | 6 |
 | 70 | 20 | 3 | 6 |
-| 71 | 20 | 0 | 0 |
-| 72 | 1 | 0 | 0 |
+| 71 | 20 | 0 | 3 |
+| 72 | 20 | 0 | 3 |
+| 73 | 20 | 0 | 3 |
+| 74 | 20 | 0 | 3 |
+| 75 | 20 | 0 | 0 |
+| 76 | 20 | 0 | 0 |
 <!-- BATCHES:END -->
 
 ## How the assets were made
