@@ -17,52 +17,60 @@ See [Not affiliated](#not-affiliated).
 | set | files | size |
 |---|---|---|
 <!-- COUNTS:START -->
-| concept images (WebP) | 411 | 61.9 MB |
-| motion clips (MP4, 10 s) | 41 | 123.4 MB |
-| concept 3D models (GLB, Draco) | 69 | 320.2 MB |
-| world models (GLB) | 63 | 87.0 MB |
-| X header + avatars (PNG) | 7 | 6.2 MB |
-| **total** | **591** | **598.7 MB** |
+| images (WebP) | 432 | 65.2 MB |
+| clips (MP4, 10 s) | 41 | 123.4 MB |
+| 3D models (GLB, Draco) | 89 | 396.2 MB |
+| world models (GLB) | 89 | 119.9 MB |
+| social: X header + avatars (PNG) | 7 | 6.2 MB |
+| **total** | **658** | **711.0 MB** |
 <!-- COUNTS:END -->
 
 ### Layout
 
+One collated folder per media type. Every filename carries its concept batch number as a prefix, so
+the whole set lives in a single folder while the version mapping stays on the file
+(`55_swarm-river-aisle.webp` is batch 55's swarm-river-aisle).
+
 ```
-concepts/<batch>/<slug>.webp           single banner and concept images (1600×800 banners, 1024×1024 square concepts), WebP q92
-concepts/<batch>/video/<slug>_10s.mp4  10-second motion clips, 960×480, H.264
-concepts/<batch>/3d/<slug>.glb         concept 3D models, glTF 2.0 (Draco mesh + WebP textures)
-world/<batch>__<slug>.glb              game-ready world models, ~14k triangles, 1024 px textures
-social/x-header/                       X profile header (3000×1200 and 1500×600, PNG) + avatar candidates
-catalog.json                           every asset with byte size, SHA-256 and dimensions
-tools/scan.py                          generic secret scan (run locally or in CI)
+images/<batch>_<slug>.webp      single banner and concept images (1600×800 banners, 1024×1024 square concepts), WebP q92
+clips/<batch>_<slug>_10s.mp4    10-second motion clips, 960×480, H.264
+3d/<batch>_<slug>.glb           concept 3D models, glTF 2.0 (Draco mesh + WebP textures)
+world/<batch>__<slug>.glb       game-ready world models, ~14k triangles, 1024 px textures
+social/x-header/                X profile header (3000×1200 and 1500×600, PNG) + avatar candidates
+catalog.json                    every asset with byte size, SHA-256, batch number and dimensions
+tools/scan.py                   generic secret scan (run locally or in CI)
 ```
 
 ### Batches
 
+Counts per concept batch. The assets themselves sit in the collated folders above.
+
 <!-- BATCHES:START -->
 | batch | images | clips | 3D |
 |---|---|---|---|
-| [50](concepts/50/) | 50 | 1 | 1 |
-| [51](concepts/51/) | 17 | 1 | 3 |
-| [52](concepts/52/) | 19 | 1 | 3 |
-| [53](concepts/53/) | 22 | 1 | 3 |
-| [54](concepts/54/) | 13 | 1 | 3 |
-| [55](concepts/55/) | 50 | 1 | 3 |
-| [56](concepts/56/) | 8 | 1 | 3 |
-| [57](concepts/57/) | 8 | 1 | 3 |
-| [58](concepts/58/) | 8 | 1 | 3 |
-| [59](concepts/59/) | 8 | 1 | 3 |
-| [60](concepts/60/) | 8 | 1 | 3 |
-| [61](concepts/61/) | 20 | 3 | 5 |
-| [62](concepts/62/) | 20 | 3 | 5 |
-| [63](concepts/63/) | 20 | 3 | 6 |
-| [64](concepts/64/) | 20 | 3 | 4 |
-| [65](concepts/65/) | 20 | 3 | 3 |
-| [66](concepts/66/) | 20 | 3 | 3 |
-| [67](concepts/67/) | 20 | 3 | 3 |
-| [68](concepts/68/) | 20 | 3 | 3 |
-| [69](concepts/69/) | 20 | 3 | 3 |
-| [70](concepts/70/) | 20 | 3 | 3 |
+| 50 | 50 | 1 | 1 |
+| 51 | 17 | 1 | 3 |
+| 52 | 19 | 1 | 3 |
+| 53 | 22 | 1 | 3 |
+| 54 | 13 | 1 | 3 |
+| 55 | 50 | 1 | 3 |
+| 56 | 8 | 1 | 3 |
+| 57 | 8 | 1 | 3 |
+| 58 | 8 | 1 | 3 |
+| 59 | 8 | 1 | 3 |
+| 60 | 8 | 1 | 3 |
+| 61 | 20 | 3 | 5 |
+| 62 | 20 | 3 | 5 |
+| 63 | 20 | 3 | 6 |
+| 64 | 20 | 3 | 6 |
+| 65 | 20 | 3 | 6 |
+| 66 | 20 | 3 | 6 |
+| 67 | 20 | 3 | 6 |
+| 68 | 20 | 3 | 6 |
+| 69 | 20 | 3 | 6 |
+| 70 | 20 | 3 | 6 |
+| 71 | 20 | 0 | 0 |
+| 72 | 1 | 0 | 0 |
 <!-- BATCHES:END -->
 
 ## How the assets were made
